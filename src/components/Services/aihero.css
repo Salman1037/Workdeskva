@@ -1,0 +1,103 @@
+.tech_hero_section {
+  
+ overflow: hidden;
+    padding: 30px 0 70px;
+    background-image: url('../../../public/images/hero/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 120px;
+     
+}
+
+.hero_bg_wrapper {
+    position: relative;
+    width: 100%;
+    padding: 140px 0 70px;
+    z-index: 2;
+
+}
+
+.hero_pattern_overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background-image: url('/images/shapes/pattern-light.png'); */
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1;
+}
+
+.tech_hero_content {
+    position: relative;
+    margin-right: 700px;
+    /* z-index: 3; */
+    /* padding: 80px 20px; */
+    text-align: left;
+    max-width: 1200px;
+    /* margin: 0 auto; */
+}
+
+.tech_hero_content h1 {
+    color: #ffffff;
+    /* font-family: 'Axiforma Bold'; */
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-align: left;
+}
+.tech_hero_content h3 {
+    color: #ffffff;
+    font-family: 'Axiforma Bold';
+    /* font-size: 48px; */
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.tech_hero_content p {
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'Axiforma Medium';
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+    .tech_hero_section {
+        padding: 80px 0;
+    }
+    
+    .tech_hero_content h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 767px) {
+    .tech_hero_section {
+        padding: 60px 0;
+    }
+    
+    .tech_hero_content {
+        padding: 40px 15px;
+    }
+    
+    .tech_hero_content h1 {
+        font-size: 28px;
+    }
+    
+    .tech_hero_content p {
+        font-size: 16px;
+    }
+}
+  .tech_hero_content h1 {
+    color: #ffffff;
+    font-family: 'Axiforma Bold';
+    font-size: 48px;
+    line-height: 1.2;
+    /* margin-bottom: 20px; */
+    text-align: left;
+}

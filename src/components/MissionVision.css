@@ -1,0 +1,44 @@
+.mission-vision-section {
+    padding: 100px 0;
+    background-color: var(--bs-light);
+    overflow: hidden;
+    position: relative;
+}
+
+.vision-statement h3,
+.mission-statement h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--bs-dark);
+    margin: 30px 0;
+}
+
+.our-vision h2,
+.our-mission h2 {
+    color: var(--bs-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.dot-pattern-animation {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.1;
+    pointer-events: none;
+    background-image: radial-gradient(circle, var(--bs-primary) 2px, transparent 8px);
+    background-size: 30px 30px;
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: translateX(-50%) rotate(0deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(360deg);
+    }
+}

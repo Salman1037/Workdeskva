@@ -1,0 +1,99 @@
+.hiring_form_section {
+    padding: 80px 0;
+    background-color: #F5F0FF;
+}
+
+.form_wrapper {
+    background-color: #fff;
+    border-radius: var(--bs-border-radius);
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 68, 235, 0.1);
+}
+
+.section_heading h2 {
+    font-family: 'Axiforma Bold';
+    color: var(--bs-primary);
+    font-size: 36px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.booking_form p {
+    font-family: 'Axiforma Medium';
+    color: #666;
+}
+
+.form-control,
+.form-select {
+    height: 55px;
+    border: 1px solid #E3F0FF;
+    border-radius: var(--bs-border-radius);
+    padding: 10px 20px;
+    font-family: 'Axiforma Regular';
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 3px rgba(0, 68, 235, 0.1);
+}
+
+.form-control::placeholder {
+    color: #999;
+}
+
+.phone_input_group {
+    display: flex;
+    gap: 10px;
+}
+
+.country_select {
+    width: 180px;
+    flex-shrink: 0;
+}
+
+.phone_input {
+    flex-grow: 1;
+}
+
+.btn-primary {
+    height: 55px;
+    padding: 0 40px;
+    font-family: 'Axiforma SemiBold';
+    font-size: 16px;
+    background-color: var(--bs-primary);
+    border: none;
+    border-radius: var(--bs-border-radius);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #003ACC;
+    transform: translateY(-2px);
+}
+
+/* Responsive Styles */
+@media (max-width: 767px) {
+    .hiring_form_section {
+        padding: 60px 0;
+    }
+
+    .form_wrapper {
+        padding: 30px 20px;
+    }
+
+    .section_heading h2 {
+        font-size: 28px;
+    }
+
+    .phone_input_group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .country_select {
+        width: 100%;
+    }
+}
