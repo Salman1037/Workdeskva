@@ -5,6 +5,7 @@ import About from './pages/About';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Pricing from './pages/Pricing';
+import ScrollToTop from './components/ScrollToTop';
 import Aisoftware from './pages/services/ai-software-engineers';
 import Digitalmarkiting from './pages/services/Digitalmarkiting';
 import Adminsupport from './pages/services/Adminsupport';
@@ -15,6 +16,7 @@ import Aidataindustry from './pages/industries/Ai-data-industry';
 function App() {
   return (
     <div className="App">
+      <ScrollToTop />
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
