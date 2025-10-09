@@ -162,7 +162,7 @@ const Aisoftware = () => {
             left: 0,
             width: '100%',
             height: '100%',
-            background: 'linear-gradient(to bottom, #1a1f2c, #2c3347)'
+            background: 'linear-gradient(to bottom, #306873, #52A7B0)'
           }}
         />
         <div style={{
