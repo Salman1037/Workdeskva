@@ -60,7 +60,7 @@
 * - 5.03 - Details Pages
 * - 5.04 - Pricing Page
 * - 5.05 - Home Pages
---bs-primary: #0044EB;
+--bs-primary: #295A64;
 #1995A2
 */
 /* Table Of Content - end
@@ -7075,14 +7075,14 @@ Responsive For Mobile & Tablet Devices
   width: 50px;
   height: 50px;
   background-color: #fff;
-  border: 2px solid #0044EB;
+  border: 2px solid #295A64;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: 'Axiforma Bold';
   font-size: 24px;
-  color: #0044EB;
+  color: #295A64;
   position: relative;
   z-index: 2;
 }
@@ -7090,7 +7090,7 @@ Responsive For Mobile & Tablet Devices
 .process-line {
   position: absolute;
   height: 2px;
-  background-color: #0044EB;
+  background-color: #295A64;
   width: 100%;
   left: 50%;
   top: 50%;

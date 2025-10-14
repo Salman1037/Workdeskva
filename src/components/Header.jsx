@@ -207,7 +207,7 @@ function Header() {
                           <div className="megamenu_pages_wrapper mb-5">
                             <div className="row">
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/ai-and-data-industry">
+                                <Link className="iconbox_block_2" to="/Ai-data-industry">
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={aiIndustryIcon} alt="ai-industry SVG Icon" />

@@ -1,8 +1,9 @@
 import React from 'react';
 
 import Clientlogos from '../components/logosloop';
-import HiringForm from '../components/pricing/HiringForm';
+
 import Workprocess from '../components/Workprocess'
+import Form from '../components/form';
 
 
 
@@ -89,7 +90,7 @@ const Pricing = () => {
               </div>
             </section> */}
       <Clientlogos />
-      <HiringForm />
+      <Form/>
         <Workprocess />
       
     </div>

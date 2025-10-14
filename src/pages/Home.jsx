@@ -11,8 +11,9 @@ import Clientlogos from '../components/logosloop';
 import WorkProcess from '../components/Workprocess';
 // import Footer from '../components/Footer';
 import OurTeam from '../components/Ourteam';
-import Contact from '../components/contact';
+
 import Testimonial from '../components/Testimonial';
+import Form from '../components/form';
 
 function Home() {
   return (
@@ -29,7 +30,8 @@ function Home() {
       <HireService />
       <Testimonial />
       <OurTeam />
-      <Contact />
+      <Form/>
+      
     </div>
   );
 }
