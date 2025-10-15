@@ -11,9 +11,15 @@ import Digitalmarkiting from './pages/services/Digitalmarkiting';
 import Adminsupport from './pages/services/Adminsupport';
 import TeamServices from './pages/services/Teamservices';
 import Aidataindustry from './pages/industries/Ai-data-industry';
-// import Contact from './pages/contact';
-
-
+import It_and_software from './pages/industries/It-and-software-industry';
+import Contact from './pages/contact';
+import E_commerce_and_retail_industry from './pages/industries/e-commerce-and-retail-industry';
+import Education_and_coaching_industry from './pages/industries/education-and-coaching-industry';
+import Healthcare_and_wellness_industry from './pages/industries/healthcare-and-wellness-industry';
+import Marketing_and_advertising_industry from './pages/industries/marketing-and-advertising-industry';
+import Real_estate_industry from './pages/industries/real-estate-industry';
+import Startups_and_entrepreneur_industry from './pages/industries/startups-and-entrepreneur-industry';
+import Blogpage from './pages/BlogPage';
 function App() {
   return (
     <div className="App">
@@ -23,12 +29,22 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/Pricing" element={<Pricing />} />
-        {/* <Route path="/contact" element={<Contact />} /> */}
+        <Route path="/contact" element={<Contact />} />
         <Route path="/Aisoftware" element={<Aisoftware />} />
         <Route path="/Digitalmarkiting" element={<Digitalmarkiting />} />
         <Route path="/Adminsupport" element={<Adminsupport />} />
         <Route path="/TeamServices" element={<TeamServices />} />
         <Route path="/Ai-data-industry" element={<Aidataindustry />} />
+        <Route path="/It-and-software-industry" element={<It_and_software />} />
+        <Route path="/E-commerce-and-retail-industry" element={<E_commerce_and_retail_industry />} />
+        <Route path="/Education-and-coaching-industry" element={<Education_and_coaching_industry />} />
+        <Route path="/Healthcare-and-wellness-industry" element={<Healthcare_and_wellness_industry />} />
+        <Route path="/Marketing-and-advertising-industry" element={<Marketing_and_advertising_industry />} />
+        <Route path="/Real-estate-industry" element={<Real_estate_industry />} />
+        <Route path="/Startups-and-entrepreneur-industry" element={<Startups_and_entrepreneur_industry />} />
+        <Route path="/blog" element={<Blogpage />} />
+
+
 
       </Routes>
       <Footer />

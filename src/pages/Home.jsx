@@ -14,6 +14,7 @@ import OurTeam from '../components/Ourteam';
 
 import Testimonial from '../components/Testimonial';
 import Form from '../components/form';
+import Blog from '../components/Blog';
 
 function Home() {
   return (
@@ -26,6 +27,7 @@ function Home() {
       <OurTechnologies />
       {/* <ScrollVelocity texts={['React Bits', 'Scroll Down']} velocity={100} className="custom-scroll-text" /> */}
       <WorkProcess />
+      <Blog/>
       <Clientlogos />
       <HireService />
       <Testimonial />

@@ -220,7 +220,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/it-and-software-industry">
+                                <Link className="iconbox_block_2" to="/It-and-software-industry">
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={webDevIndustryIcon} alt="web-dev-industry SVG Icon" />
