@@ -98,18 +98,16 @@ const BlogPage = () => {
   return (
     <div className="page_wrapper bg-light" style={{ fontFamily: "sans-serif" }}>
       {/* Header */}
-      <header className="text-center py-4 bg-dark text-white">
-        <h1>Work Desk VA</h1>
-        <p className="mb-0">Latest Blogs</p>
-      </header>
+   
 
       {/* Hero Section */}
       <section
-        className="page_banner_section text-center text-white py-5"
+        className="page_banner_section text-center text-white "
         style={{
           backgroundImage: `url("/assets/images/shapes/bg_pattern_3.svg")`,
           backgroundSize: "cover",
           backgroundPosition: "center",
+         marginTop: '90px'
         }}
       >
         <div className="container">
