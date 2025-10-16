@@ -20,7 +20,7 @@ const GetToKnowWorkDeskVA = () => {
                         <div className="content-wrapper">
                             <div className="section-title">
                                 <h2>Get to Know Work Desk VA</h2>
-                                <p className="description">
+                                <p className=" text-start">
                                     Work Desk VA is a leading remote staffing company dedicated to connecting businesses with top-tier virtual professionals. Our mission is to empower companies to scale efficiently by providing reliable, skilled, and flexible remote talent across a wide range of industries. Discover how our commitment to quality and client success has made us a trusted partner for organizations worldwide.
                                 </p>
                                 <div className="mt-4">

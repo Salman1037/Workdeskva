@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import './Hireservice.css';
-// import images if in src/assets/images
-// Removed image imports; use public paths directly in JSX
 
 const tabData = [
   {
@@ -122,25 +121,47 @@ const HireService = () => {
                 </motion.div>
 
                 <div className="service-cards">
-                  {currentTab.cards.map((card, index) => (
-                    <motion.div 
-                      className="service-card"
-                      key={index}
-                      variants={itemVariants}
-                    >
-                      <div className="service-card-content">
-                        <div className="role-info">
-                          <div className="role-details">
-                            <h4>{card.title}</h4>
-                            <p>{card.desc}</p>
+                  {currentTab.cards.map((card, index) => {
+                    // Map card titles to App.js routes
+                    let url = '#';
+                    if (currentTab.key === 'ai') {
+                      if (card.title === 'AI Development') url = '/Aisoftware';
+                      if (card.title === 'Full-Stack Development') url = '/Dedicated-developer';
+                      if (card.title === 'Software Architecture') url = '/project-management';
+                    } else if (currentTab.key === 'marketing') {
+                      if (card.title === 'Social Media Management') url = '/Digitalmarkiting';
+                      if (card.title === 'SEO Optimization') url = '/seo-optimization';
+                      if (card.title === 'Content Marketing') url = '/content-writing';
+                    } else if (currentTab.key === 'support') {
+                      if (card.title === 'Customer Service Excellence') url = '/customer-support';
+                      if (card.title === 'Administrative Support') url = '/admin-support';
+                      if (card.title === 'Data Management') url = '/research-report';
+                    } else if (currentTab.key === 'team') {
+                      if (card.title === 'Team Building') url = '/remote-team-scaling';
+                      if (card.title === 'Project Management') url = '/project-management';
+                      if (card.title === 'Resource Planning') url = '/hire-dedicated-team';
+                    }
+                    return (
+                      <Link to={url} key={index} style={{ textDecoration: 'none' }}>
+                        <motion.div 
+                          className="service-card"
+                          variants={itemVariants}
+                        >
+                          <div className="service-card-content">
+                            <div className="role-info">
+                              <div className="role-details">
+                                <h4>{card.title}</h4>
+                                <p>{card.desc}</p>
+                              </div>
+                            </div>
+                            <div className="service-card-arrow">
+                              <i className="fas fa-arrow-right"></i>
+                            </div>
                           </div>
-                        </div>
-                        <div className="service-card-arrow">
-                          <i className="fas fa-arrow-right"></i>
-                        </div>
-                      </div>
-                    </motion.div>
-                  ))}
+                        </motion.div>
+                      </Link>
+                    );
+                  })}
                 </div>
               </div>
 

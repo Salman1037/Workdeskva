@@ -131,12 +131,18 @@
 	transform: translateY(-50%) scale(1.1);
 }
 @media (max-width: 900px) {
-	.slideContent {
-		flex-direction: column;
-		min-height: auto;
-		padding: 0;
-		margin: 0 clamp(10px, 3vw, 32px);
-	}
+   .iconLeft, .iconRight {
+	   width: 32px;
+	   height: 32px;
+	   font-size: 1rem;
+	   background: rgba(255, 255, 255, 0.9);
+   }
+   .iconLeft {
+	   left: 18px;
+   }
+   .iconRight {
+	   right: 18px;
+   }
 	.slideImage, .slideText {
 		flex: unset;
 		width: 100%;

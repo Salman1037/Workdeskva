@@ -130,10 +130,11 @@ const testimonials = [
   { name: "Samantha De Ceco", message: "Talha did a fantastic job with creating an AI ML Model, highly recommended.", avatar: "https://randomuser.me/api/portraits/women/65.jpg" },
   { name: "David York", message: "Another great job completed, we highly recommend Talha. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
   { name: "David York", message: "Talha did a great job, he's very easy to work with, and a true professional. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
-  { name: "Lauren Stevens", message: "Tallha delivered good work on this AI Chatbot development project and I enjoyed working with him. His communication was top-notch, he met all deadlines, and his skills were strong. I’ll likely have more jobs for him in the future.", avatar: "https://randomuser.me/api/portraits/women/12.jpg" },
+   { name: "Lauren Stevens", message: "Talha's skills in AI and ChatBot are exceptional. He delivered quick and great results. If you are looking for someone with AI skills, he is the one. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/women/26.jpg" },
+  { name: "Lauren Stevens", message: "Tallha delivered good work on this AI Chatbot development project and I enjoyed working with him. His communication was top-notch, he met all deadlines, and his skills were strong. I’ll likely have more jobs for him in the future.", avatar: "https://randomuser.me/api/portraits/women/26.jpg" },
   { name: "Jack Stevens", message: "Tallha is exceptional. His skills in Angular and NodeJS are great. He did a quick job and delivered us quality work. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/22.jpg" },
-  { name: "Lauren Stevens", message: "Talha's skills in AI and ChatBot are exceptional. He delivered quick and great results. If you are looking for someone with AI skills, he is the one. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/women/22.jpg" },
-  { name: "Ahmad Mughal", message: "Talha did an exceptional job. His expertise in AI and NLP are excellent. He understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/28.jpg" },
+  // { name: "Lauren Stevens", message: "Talha's skills in AI and ChatBot are exceptional. He delivered quick and great results. If you are looking for someone with AI skills, he is the one. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/women/22.jpg" },
+  { name: "Ahmad Mughal", message: "Talha did an exceptional job. His expertise in AI and NLP are excellent. He understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/67.jpg" },
 ];
 
 const Testimonial = () => {

@@ -28,12 +28,12 @@ function Blog() {
                 <li>UI/UX</li>
               </ul>
               <ul className="post_meta unordered_list">
-                <li>
+                {/* <li>
                   <img src="/assets/images/icons/icon_calendar.svg" loading="lazy" alt="Icon Calendar" /> 11/12/2024
                 </li>
                 <li>
                   <i className="fa-regular fa-comment-lines" /> 24
-                </li>
+                </li> */}
               </ul>
             </div>
             <h3 className="blog_post_title">
@@ -63,12 +63,12 @@ function Blog() {
                 <li>Mobile App</li>
               </ul>
               <ul className="post_meta unordered_list">
-                <li>
+                {/* <li>
                   <img src="/assets/images/icons/icon_calendar.svg" loading="lazy" alt="Icon Calendar" /> 11/12/2024
                 </li>
                 <li>
                   <i className="fa-regular fa-comment-lines" /> 24
-                </li>
+                </li> */}
               </ul>
             </div>
             <h3 className="blog_post_title">
@@ -98,12 +98,12 @@ function Blog() {
                 <li>Technology</li>
               </ul>
               <ul className="post_meta unordered_list">
-                <li>
+                {/* <li>
                   <img src="/assets/images/icons/icon_calendar.svg" loading="lazy" alt="Icon Calendar" /> 11/12/2024
                 </li>
                 <li>
                   <i className="fa-regular fa-comment-lines" /> 24
-                </li>
+                </li> */}
               </ul>
             </div>
             <h3 className="blog_post_title">

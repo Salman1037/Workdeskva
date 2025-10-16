@@ -31,10 +31,10 @@ const WhyHireWithWorkdeskVA = () => {
                                 <i className="fas fa-star"></i>
                             </div>
                             <h3>Top-Tier Talent</h3>
-                            <p>
-                                With only a top 1% acceptance rate, we handpick remote medical assistants and specialized staff who 
-                                are rigorously vetted, expertly trained, and prepared to excel immediately.
-                            </p>
+                                <p>
+                                    With only a top 1% acceptance rate, we handpick remote software engineers and IT specialists who
+                                    are rigorously vetted, expertly trained, and prepared to excel immediately on your projects.
+                                </p>
                         </div>
                     </div>
 

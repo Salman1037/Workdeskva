@@ -83,7 +83,7 @@ const OurTeam = () => {
           <img src="assets/images/avatar/azhar.jpg" alt="Julian Barrett" style={{width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%'}} />
         </div>
         <div className="insurance-role-content">
-          <div className="insurance-role-title">Julian Barrett</div>
+          <div className="insurance-role-title">Ethan Carter</div>
           <div className="insurance-role-desc">Graphic Designer</div>
           <div className="insurance-role-about">Creates compelling visuals and brand assets for digital platforms.</div>
         </div>
