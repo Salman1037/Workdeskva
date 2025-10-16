@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useInView, useAnimation } from 'framer-motion';
 
 // import './WorkProcess.css';
@@ -204,8 +205,8 @@ const WorkProcess = () => {
         </div>
 
         <div className="action-buttons text-center">
-          <button className="btn btn-primary hire-now-btn">Hire Now</button>
-          <button className="btn btn-outline-primary explore-btn">Explore Pricing</button>
+          <Link to="/contact" className="btn btn-primary hire-now-btn">Hire Now</Link>
+          <Link to="/Pricing" className="btn btn-outline-primary explore-btn">Explore Pricing</Link>
         </div>
       </div>
     </section>

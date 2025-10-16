@@ -86,28 +86,28 @@ const Footer = () => {
               <h3 className="footer_info_title">Services</h3>
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="ai-ml.php">
+                  <a href="ai-ml">
                     <span className="icon_list_text">
                       AI Mechine Learning
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="dedicated-developer.php">
+                  <a href="dedicated-developer">
                     <span className="icon_list_text">
                       Dedicated Developer
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="devops-cloud.php">
+                  <a href="devops-cloud">
                     <span className="icon_list_text">
                       DevOps &amp; Cloud Engineers
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="qa-testing.php">
+                  <a href="qa-testing">
                     <span className="icon_list_text">
                       QA &amp; Testing
                     </span>
@@ -121,28 +121,28 @@ const Footer = () => {
               <h3 className="footer_info_title" />
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="email-marketing.php">
+                  <a href="email-marketing">
                     <span className="icon_list_text">
                       Email Marketing
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="e-commerce.php">
+                  <a href="e-commerce">
                     <span className="icon_list_text">
                       E-Commerce Services
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="search-engine-optimization.php">
+                  <a href="search-engine-optimization">
                     <span className="icon_list_text">
                       SEO Optimization
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="customer-support.php">
+                  <a href="customer-support">
                     <span className="icon_list_text">
                       Customer Support
                     </span>
@@ -156,14 +156,14 @@ const Footer = () => {
               <h3 className="footer_info_title">Information</h3>
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="about.php">
+                  <a href="about">
                     <span className="icon_list_text">
                       About Work Desk VA
                     </span>
                   </a>
                 </li>
                 <li>
-                  <a href="pricing.php">
+                  <a href="pricing">
                     <span className="icon_list_text">
                       Our Plans
                     </span>
@@ -177,7 +177,7 @@ const Footer = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="blog.php">
+                  <a href="blog">
                     <span className="icon_list_text">
                       Blogs
                     </span>
@@ -245,10 +245,10 @@ const Footer = () => {
         Copyright © 2025 Work Desk VA, All rights reserved.
       </p>
       <p className="copyright_text m-0">
-        <a href="support.php" target="_blank">Support</a> |
-        <a href="privacy-policy.php" target="_blank">Privacy</a> |
-        <a href="terms.php" target="_blank">Terms &amp; Condition </a> |
-        <a href="refund-policy.php" target="_blank">Refund Policy </a>
+        <a href="support" target="_blank">Support</a> |
+        <a href="privacy-policy" target="_blank">Privacy</a> |
+        <a href="terms" target="_blank">Terms &amp; Condition </a> |
+        <a href="refund-policy" target="_blank">Refund Policy </a>
       </p>
     </div>
   </div>

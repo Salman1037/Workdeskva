@@ -124,6 +124,7 @@
 
 
 import React, { useState, useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const heroTexts = [
   'Match your Ambition',
@@ -385,13 +386,14 @@ function Hero() {
               </p>
               
               <div className="hero_buttons">
-                <a href="#services" className="btn btn-primary">
+                {/* Use Link for internal navigation */}
+                <Link to="/Aisoftware" className="btn btn-primary">
                   <span className="btn_label" data-text="Get Started">Get Started</span>
                   <i className="btn_icon fas fa-arrow-right"></i>
-                </a>
-                <a href="#about" className="btn btn-outline-light">
+                </Link>
+                <Link to="/about" className="btn btn-outline-light">
                   <span className="btn_label" style={{color:'white'}} data-text="Learn More">Learn More</span>
-                </a>
+                </Link>
               </div>
               
               <div className="hero_trust_indicator">

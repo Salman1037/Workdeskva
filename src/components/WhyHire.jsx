@@ -32,7 +32,7 @@ const WhyHireWithWorkdeskVA = () => {
                             </div>
                             <h3>Top-Tier Talent</h3>
                             <p>
-                                With only a 2% acceptance rate, we handpick remote medical assistants and specialized staff who 
+                                With only a top 1% acceptance rate, we handpick remote medical assistants and specialized staff who 
                                 are rigorously vetted, expertly trained, and prepared to excel immediately.
                             </p>
                         </div>

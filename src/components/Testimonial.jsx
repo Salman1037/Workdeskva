@@ -121,19 +121,19 @@
 import React from "react";
 
 const testimonials = [
-  { name: "James Dixon", message: "Fantastically professional! Will use again and would absolutely recommend!" },
-  { name: "Danny Binson", message: "Talha did an outstanding job on our project. He quickly understood complex requirements, optimized performance, and delivered advanced features with clean, scalable code. Communication was clear and proactive. Highly recommended for any AI, web, or full-stack project." },
-  { name: "Jenny Mustazza", message: "Talha is extremely talented and delivered the project on time and on budget. I would definitely recommend Talha for any machine learning project you need help with!" },
-  { name: "Chris Allen", message: "Talha was a pleasure to work with. He submitted a strong application and clearly explained his approach to the task from the outset. The quality of his work was excellent, and his communication throughout the project was reliable and clear." },
-  { name: "James Stinson, Full Potential", message: "Great contractor, will work with again. Thank you!" },
-  { name: "Enid Crooks", message: "Thank you for your hard work." },
-  { name: "Samantha De Ceco", message: "Talha did a fantastic job with creating an AI ML Model, highly recommended." },
-  { name: "David York", message: "Another great job completed, we highly recommend Talha. 5-stars!" },
-  { name: "David York", message: "Talha did a great job, he's very easy to work with, and a true professional. 5-stars!" },
-  { name: "Lauren Stevens", message: "Tallha delivered good work on this AI Chatbot development project and I enjoyed working with him. His communication was top-notch, he met all deadlines, and his skills were strong. I’ll likely have more jobs for him in the future." },
-  { name: "Jack Stevens", message: "Tallha is exceptional. His skills in Angular and NodeJS are great. He did a quick job and delivered us quality work. HIGHLY RECOMMENDED!" },
-  { name: "Lauren Stevens", message: "Talha's skills in AI and ChatBot are exceptional. He delivered quick and great results. If you are looking for someone with AI skills, he is the one. HIGHLY RECOMMENDED!" },
-  { name: "Ahmad Mughal", message: "Talha did an exceptional job. His expertise in AI and NLP are excellent. He understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!" },
+  { name: "James Dixon", message: "Fantastically professional! Will use again and would absolutely recommend!", avatar: "https://randomuser.me/api/portraits/men/75.jpg" },
+  { name: "Danny Binson", message: "Talha did an outstanding job on our project. He quickly understood complex requirements, optimized performance, and delivered advanced features with clean, scalable code. Communication was clear and proactive. Highly recommended for any AI, web, or full-stack project.", avatar: "https://randomuser.me/api/portraits/men/32.jpg" },
+  { name: "Jenny Mustazza", message: "Talha is extremely talented and delivered the project on time and on budget. I would definitely recommend Talha for any machine learning project you need help with!", avatar: "https://randomuser.me/api/portraits/women/68.jpg" },
+  { name: "Chris Allen", message: "Talha was a pleasure to work with. He submitted a strong application and clearly explained his approach to the task from the outset. The quality of his work was excellent, and his communication throughout the project was reliable and clear.", avatar: "https://randomuser.me/api/portraits/men/65.jpg" },
+  { name: "James Stinson, Full Potential", message: "Great contractor, will work with again. Thank you!", avatar: "https://randomuser.me/api/portraits/men/44.jpg" },
+  { name: "Enid Crooks", message: "Thank you for your hard work.", avatar: "https://randomuser.me/api/portraits/women/44.jpg" },
+  { name: "Samantha De Ceco", message: "Talha did a fantastic job with creating an AI ML Model, highly recommended.", avatar: "https://randomuser.me/api/portraits/women/65.jpg" },
+  { name: "David York", message: "Another great job completed, we highly recommend Talha. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
+  { name: "David York", message: "Talha did a great job, he's very easy to work with, and a true professional. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
+  { name: "Lauren Stevens", message: "Tallha delivered good work on this AI Chatbot development project and I enjoyed working with him. His communication was top-notch, he met all deadlines, and his skills were strong. I’ll likely have more jobs for him in the future.", avatar: "https://randomuser.me/api/portraits/women/12.jpg" },
+  { name: "Jack Stevens", message: "Tallha is exceptional. His skills in Angular and NodeJS are great. He did a quick job and delivered us quality work. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/22.jpg" },
+  { name: "Lauren Stevens", message: "Talha's skills in AI and ChatBot are exceptional. He delivered quick and great results. If you are looking for someone with AI skills, he is the one. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/women/22.jpg" },
+  { name: "Ahmad Mughal", message: "Talha did an exceptional job. His expertise in AI and NLP are excellent. He understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/28.jpg" },
 ];
 
 const Testimonial = () => {
@@ -151,6 +151,13 @@ const Testimonial = () => {
           {testimonials.map((t, idx) => (
             <article className="card" key={idx}>
               <div className="card-inner">
+                <div className="avatar-block" style={{ marginBottom: 10 }}>
+                  <img
+                    src={t.avatar}
+                    alt={t.name}
+                    style={{ width: 60, height: 60, borderRadius: "50%", objectFit: "cover", border: "2px solid #E3F0FF" }}
+                  />
+                </div>
                 <p className="message">“{t.message}”</p>
                 <div className="author">{t.name}</div>
               </div>
@@ -161,6 +168,9 @@ const Testimonial = () => {
       </div>
 
       <style>{`
+        .avatar-block img {
+          box-shadow: 0 2px 8px rgba(174,191,210,0.13);
+        }
         :root{
           --teal: #1995A2;
           --card-bg: #fff;
