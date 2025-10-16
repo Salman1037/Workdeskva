@@ -20,6 +20,9 @@ import Marketing_and_advertising_industry from './pages/industries/marketing-and
 import Real_estate_industry from './pages/industries/real-estate-industry';
 import Startups_and_entrepreneur_industry from './pages/industries/startups-and-entrepreneur-industry';
 import Blogpage from './pages/BlogPage';
+import Serviceoffer from './pages/Blogs/services-offered-in-customer-support';
+import Alookup from './pages/Blogs/A-look-at-a-virtual-assistants-work-desk-setup';
+import Areview from './pages/Blogs/A-review-of-trustworthy-admin-support-service';
 function App() {
   return (
     <div className="App">
@@ -43,6 +46,10 @@ function App() {
         <Route path="/Real-estate-industry" element={<Real_estate_industry />} />
         <Route path="/Startups-and-entrepreneur-industry" element={<Startups_and_entrepreneur_industry />} />
         <Route path="/blog" element={<Blogpage />} />
+        <Route path="/services-offered-in-customer-support" element={<Serviceoffer />} />
+        <Route path="/a-look-at-a-virtual-assistants-work-desk-setup" element={<Alookup />} />
+        <Route path="/a-review-of-trustworthy-admin-support-service" element={<Areview />} />
+
 
 
 

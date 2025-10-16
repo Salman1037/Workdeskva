@@ -12,58 +12,86 @@ const BlogPage = () => {
   // Mock data to simulate PHP backend
   const mockPosts = [
     {
-      slug: "how-to-work-efficiently",
-      title: "How to Work Efficiently",
+      slug: "services-offered-in-customer-support",
+      title: "Services Offered in Customer Support",
       excerpt:
-        "Discover the top productivity tips to improve your workflow and achieve more in less time.",
+        "Customer Support - Services is the term given to helpful services that are designed for customers during any stage of their relationship with a company.",
       author: "Admin",
       date: "2025-10-01",
-      image: "/images/blog/admin-support-service.jpg",
+      image: "/assets/images/blog/custom-support.jpg",
       categories: ["Productivity"],
       tags: ["Efficiency", "Work", "Tips"],
     },
     {
-      slug: "remote-team-collaboration",
-      title: "Remote Team Collaboration",
+      slug: "a-look-at-a-virtual-assistants-work-desk-setup",
+      title: "A Look at a Virtual Assistant’s Work-Desk Setup",
       excerpt:
-        "Learn the best tools and strategies for seamless remote team collaboration in 2025.",
+        "Companies look for new ways to work faster, spend less and outperform the competition. A smart desk setup is step one.",
       author: "Work Desk Team",
       date: "2025-09-20",
-      image: "/assets/images/blog/custom-support.jpg",
+      image: "/assets/images/blog/virtual-assistants-work-desk-setup.jpg",
       categories: ["Remote Work"],
       tags: ["Teamwork", "Remote", "Communication"],
     },
     {
-      slug: "boost-your-creativity",
-      title: "Boost Your Creativity",
+      slug: "a-review-of-trustworthy-admin-support-service",
+      title: "A Review of Trustworthy Admin Support Service",
       excerpt:
-        "Explore techniques to enhance creativity and bring innovative ideas to life.",
+        " Because businesses are choosing more flexible, digital, and economical ways to run, Work Desk VAs are key for managing daily operations.",
       author: "John Doe",
       date: "2025-08-15",
-      image: "/assets/images/blog/virtual-assistants-work-desk-setup.jpg",
+      image: "/assets/images/blog/admin-support-service.jpg",
       categories: ["Inspiration"],
       tags: ["Creativity", "Ideas", "Innovation"],
     },
+    // {
+    //   slug: "virtual-assistant-best-practices",
+    //   title: "Virtual Assistant Best Practices",
+    //   excerpt:
+    //     "Learn the essential practices and strategies to excel as a virtual assistant in today's digital workplace.",
+    //   author: "Work Desk VA",
+    //   date: "2025-09-15",
+    //   image: "/assets/images/blog/virtual-assistants-work-desk-setup.jpg",
+    //   categories: ["Virtual Assistant"],
+    //   tags: ["VA", "Best Practices", "Skills"],
+    // },
+    // {
+    //   slug: "time-management-tips",
+    //   title: "Time Management Tips for Virtual Assistants",
+    //   excerpt:
+    //     "Master the art of time management with these proven strategies for virtual assistants.",
+    //   author: "Sarah Johnson",
+    //   date: "2025-09-10",
+    //   image: "/assets/images/blog/admin-support-service.jpg",
+    //   categories: ["Productivity"],
+    //   tags: ["Time Management", "Productivity", "VA"],
+    // },
+    // {
+    //   slug: "client-communication",
+    //   title: "Effective Client Communication Strategies",
+    //   excerpt:
+    //     "Develop strong client relationships through effective communication techniques and best practices.",
+    //   author: "Work Desk Team",
+    //   date: "2025-09-05",
+    //   image: "/assets/images/blog/custom-support.jpg",
+    //   categories: ["Communication"],
+    //   tags: ["Client Relations", "Communication", "Business"],
+    // },
+    // {
+    //   slug: "digital-tools-vas",
+    //   title: "Essential Digital Tools for Virtual Assistants",
+    //   excerpt:
+    //     "A comprehensive guide to the must-have digital tools and software for modern virtual assistants.",
+    //   author: "Tech Expert",
+    //   date: "2025-08-30",
+    //   image: "/assets/images/blog/virtual-assistants-work-desk-setup.jpg",
+    //   categories: ["Technology"],
+    //   tags: ["Tools", "Software", "Productivity"],
+    // }
   ];
 
-  const categories = {
-    Productivity: 3,
-    "Remote Work": 2,
-    Inspiration: 4,
-  };
-
-  const tags = {
-    Work: 3,
-    Creativity: 2,
-    Innovation: 1,
-    Teamwork: 1,
-  };
-
-  // Pagination setup
-  const postsPerPage = 2;
-  const [page, setPage] = useState(1);
-  const totalPages = Math.ceil(mockPosts.length / postsPerPage);
-  const paginatedPosts = mockPosts.slice((page - 1) * postsPerPage, page * postsPerPage);
+  // Display all posts without pagination
+  const allPosts = mockPosts;
 
   // Swiper setup: use modules via the `modules` prop on the Swiper component
 
@@ -145,16 +173,16 @@ const BlogPage = () => {
           <div className="row">
             {/* Blog Posts */}
             <div className="col-lg-8">
-              {paginatedPosts.length === 0 ? (
+              {allPosts.length === 0 ? (
                 <p>No posts found.</p>
               ) : (
-                paginatedPosts.map((post, index) => (
+                allPosts.map((post, index) => (
                   <div
                     className="d-flex flex-column flex-md-row mb-4 p-3 bg-white shadow-sm rounded"
                     key={index}
                   >
                     <div className="flex-shrink-0 me-md-4 mb-3 mb-md-0">
-                      <a href={`post/${post.slug}`}>
+                      <a href={`/${post.slug}`}>
                         <img
                           src={post.image}
                           alt={post.title}
@@ -165,7 +193,7 @@ const BlogPage = () => {
                     </div>
                     <div className="flex-grow-1">
                       <h4>
-                        <a href={`post/${post.slug}`} className="text-dark">
+                        <a href={`/${post.slug}`} className="text-dark">
                           {post.title}
                         </a>
                       </h4>
@@ -179,101 +207,69 @@ const BlogPage = () => {
                         </li>
                       </ul>
                       <a
-                        className="btn btn-dark mt-2"
-                        href={`post/${post.slug}`}
+                        className="btn btn-dark mt-3 px-4 py-2 d-inline-flex align-items-center gap-2 rounded-2"
+                        href={`/${post.slug}`}
+                        style={{
+                          transition: "all 0.3s ease"
+                        }}
+                        onMouseEnter={(e) => {
+                          e.currentTarget.style.transform = "translateY(-2px)";
+                        }}
+                        onMouseLeave={(e) => {
+                          e.currentTarget.style.transform = "translateY(0)";
+                        }}
                       >
-                        <span className="me-2">Read More</span>
-                        <FaArrowRight />
+                        <span>Read More</span>
+                        <FaArrowRight className="fs-6" />
                       </a>
                     </div>
                   </div>
                 ))
               )}
 
-              {/* Pagination */}
-              {totalPages > 1 && (
-                <div className="d-flex justify-content-center mt-4">
-                  <button
-                    className="btn btn-outline-dark me-2"
-                    disabled={page === 1}
-                    onClick={() => setPage(page - 1)}
-                  >
-                    Prev
-                  </button>
-                  <span className="align-self-center">
-                    Page {page} of {totalPages}
-                  </span>
-                  <button
-                    className="btn btn-outline-dark ms-2"
-                    disabled={page === totalPages}
-                    onClick={() => setPage(page + 1)}
-                  >
-                    Next
-                  </button>
-                </div>
-              )}
+
             </div>
 
             {/* Sidebar */}
             <div className="col-lg-4 mt-5 mt-lg-0">
-              {/* Search */}
+              {/* Featured Posts */}
               <div className="p-4 bg-white shadow-sm rounded mb-4">
-                <h5>Search</h5>
-                <input
-                  type="text"
-                  className="form-control mt-2"
-                  placeholder="Search..."
-                />
-              </div>
-
-              {/* Latest Posts */}
-              <div className="p-4 bg-white shadow-sm rounded mb-4">
-                <h5>Latest</h5>
-                <ul className="list-unstyled mt-3">
-                  {mockPosts.slice(0, 3).map((p, i) => (
-                    <li key={i} className="mb-3">
-                      <h6 className="mb-1">
-                        <a href={`post/${p.slug}`} className="text-dark">
-                          {p.title}
-                        </a>
-                      </h6>
-                      <small className="text-muted">
-                        <FaCalendarAlt /> {p.date}
-                      </small>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Categories */}
-              <div className="p-4 bg-white shadow-sm rounded mb-4">
-                <h5>Categories</h5>
-                <ul className="list-unstyled mt-3">
-                  {Object.entries(categories).map(([name, count]) => (
-                    <li key={name} className="mb-2">
-                      <a href={`?cat=${name}`} className="text-dark">
-                        <FaArrowRight className="me-1" />
-                        {name} ({count})
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Tags */}
-              <div className="p-4 bg-white shadow-sm rounded mb-4">
-                <h5>Popular Tags</h5>
-                <div className="d-flex flex-wrap gap-2 mt-3">
-                  {Object.keys(tags).map((tag, i) => (
-                    <a
-                      href={`?tag=${tag}`}
-                      key={i}
-                      className="badge bg-secondary text-white text-decoration-none"
-                    >
-                      {tag}
-                    </a>
-                  ))}
-                </div>
+                <h5 className="fw-bold mb-4">Featured Posts</h5>
+                {mockPosts.slice(0, 3).map((post, index) => (
+                  <div key={index} className={`card border-0 ${index !== 2 ? 'mb-4' : ''}`}>
+                    <div className="row g-0">
+                      <div className="col-4">
+                        <img 
+                          src={post.image} 
+                          alt={post.title}
+                          className="img-fluid rounded"
+                          style={{ objectFit: 'cover', height: '100%' }}
+                        />
+                      </div>
+                      <div className="col-8">
+                        <div className="card-body py-0 ps-3 pe-0">
+                          <h6 className="card-title mb-1">
+                            <a 
+                              href={`/${post.slug}`} 
+                              className="text-dark text-decoration-none"
+                              style={{ transition: "color 0.3s ease" }}
+                              onMouseEnter={(e) => e.currentTarget.style.color = "#0d6efd"}
+                              onMouseLeave={(e) => e.currentTarget.style.color = "#212529"}
+                            >
+                              {post.title}
+                            </a>
+                          </h6>
+                          <p className="card-text">
+                            <small className="text-muted">
+                              <FaCalendarAlt className="me-1" size={12} />
+                              {post.date}
+                            </small>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

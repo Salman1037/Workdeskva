@@ -1,44 +1,81 @@
+
 .mission-vision-section {
-    padding: 100px 0;
+    padding: 100px 0 80px 0;
     background-color: var(--bs-light);
     overflow: hidden;
     position: relative;
+    min-height: 60vh;
 }
 
-.vision-statement h3,
-.mission-statement h3 {
-    font-size: 3rem;
-    font-weight: 700;
-    color: var(--bs-dark);
-    margin: 30px 0;
+
+.mv-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 32px 0 rgba(25, 149, 162, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+    transition: box-shadow 0.2s;
+}
+.mv-card:hover {
+    box-shadow: 0 12px 40px 0 rgba(25, 149, 162, 0.16);
 }
 
-.our-vision h2,
-.our-mission h2 {
+.mv-title {
     color: var(--bs-primary);
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
 }
 
-.dot-pattern-animation {
-    position: absolute;
-    width: 600px;
-    height: 600px;
-    left: 50%;
-    transform: translateX(-50%);
-    opacity: 0.1;
-    pointer-events: none;
-    background-image: radial-gradient(circle, var(--bs-primary) 2px, transparent 8px);
-    background-size: 30px 30px;
-    animation: rotate 20s linear infinite;
+.mv-statement {
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: var(--bs-dark);
+    margin: 0 0 10px 0;
+    line-height: 1.5;
 }
 
-@keyframes rotate {
-    from {
-        transform: translateX(-50%) rotate(0deg);
+.mv-icon {
+    font-size: 2.5rem;
+    color: var(--bs-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background: #e3f0ff;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.dot-svg {
+    display: block;
+    margin: 0 auto;
+    animation: dotMove 4s linear infinite alternate;
+}
+
+@keyframes dotMove {
+    0% { opacity: 0.3; transform: translateY(0); }
+    50% { opacity: 1; transform: translateY(-10px); }
+    100% { opacity: 0.3; transform: translateY(0); }
+}
+
+
+
+
+@media (max-width: 991px) {
+    .mission-vision-section {
+        padding: 60px 0 40px 0;
     }
-    to {
-        transform: translateX(-50%) rotate(360deg);
+    .mv-card {
+        min-height: 220px;
+        padding: 1.5rem 0.5rem;
+    }
+    .dot-svg {
+        display: none;
     }
 }
