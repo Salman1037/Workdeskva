@@ -59,78 +59,86 @@ const TeamServices = () => {
         <div className="row g-4 justify-content-center">
           {/* Remote Team Scaling */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-chart-line"></i>
+            <a href="/remote-team-scaling" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-chart-line"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Remote Team Scaling</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Scale your team efficiently with our flexible remote staffing solutions. Add top talent quickly and adjust team size based on your project needs, ensuring optimal resource utilization.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Remote Team Scaling</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Scale your team efficiently with our flexible remote staffing solutions. Add top talent quickly and adjust team size based on your project needs, ensuring optimal resource utilization.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Hire Dedicated Team */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-users"></i>
+            <a href="/hire-dedicated-team" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-users"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Hire Dedicated Team</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Get a fully committed team working exclusively on your projects. Our dedicated teams integrate seamlessly with your workflow, bringing expertise and dedication to achieve your goals.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Hire Dedicated Team</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Get a fully committed team working exclusively on your projects. Our dedicated teams integrate seamlessly with your workflow, bringing expertise and dedication to achieve your goals.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Talent Vetting Process */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-check-circle"></i>
+            <a href="/talent-vetting-process" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-check-circle"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Talent Vetting Process</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Rigorous screening process to ensure only the best talent joins your team. Technical assessments, communication skills evaluation, and background checks guarantee high-quality professionals.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Talent Vetting Process</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Rigorous screening process to ensure only the best talent joins your team. Technical assessments, communication skills evaluation, and background checks guarantee high-quality professionals.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* 48 Hours Onboarding */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-clock"></i>
+            <a href="/onboarding" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-clock"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>48 Hours Onboarding</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Quick and efficient team deployment within 48 hours. Our streamlined onboarding process ensures your team is ready to start contributing to your projects immediately.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>48 Hours Onboarding</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Quick and efficient team deployment within 48 hours. Our streamlined onboarding process ensures your team is ready to start contributing to your projects immediately.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>

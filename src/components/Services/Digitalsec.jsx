@@ -58,7 +58,7 @@ const Digitalsec = () => {
         <div className="row g-4 justify-content-center">
           {/* Email Marketing */}
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/email-marketing" className="text-decoration-none w-100 h-100">
+            <a href="/email-marketing" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',
@@ -79,7 +79,7 @@ const Digitalsec = () => {
 
           {/* SEO Optimization */}
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/seo-optimization" className="text-decoration-none w-100 h-100">
+            <a href="/seo-optimization" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',
@@ -100,7 +100,7 @@ const Digitalsec = () => {
 
           {/* E-commerce Services */}
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/ecommerce-marketing" className="text-decoration-none w-100 h-100">
+            <a href="/ecommerce-marketing" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',
@@ -121,7 +121,7 @@ const Digitalsec = () => {
 
           {/* Content Writing */}
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/content-writing" className="text-decoration-none w-100 h-100">
+            <a href="/content-writing" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',
@@ -142,7 +142,7 @@ const Digitalsec = () => {
 
           {/* Research and Reporting */}
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/marketing-research" className="text-decoration-none w-100 h-100">
+            <a href="/research-report" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',

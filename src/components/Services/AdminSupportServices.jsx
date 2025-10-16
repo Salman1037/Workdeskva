@@ -59,78 +59,86 @@ const AdminSupportServices = () => {
         <div className="row g-4 justify-content-center">
           {/* Admin Support */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-tasks"></i>
+            <a href="/admin-support" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-tasks"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Admin Support</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Comprehensive administrative assistance including data entry, document management, scheduling, email management, and day-to-day operational tasks to keep your business running smoothly.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Admin Support</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Comprehensive administrative assistance including data entry, document management, scheduling, email management, and day-to-day operational tasks to keep your business running smoothly.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Customer Support */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-headset"></i>
+            <a href="/customer-support" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-headset"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Customer Support</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    24/7 customer service excellence with dedicated support representatives handling inquiries, resolving issues, and ensuring highest levels of customer satisfaction across all time zones.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Customer Support</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  24/7 customer service excellence with dedicated support representatives handling inquiries, resolving issues, and ensuring highest levels of customer satisfaction across all time zones.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Live Chat Support */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-comments"></i>
+            <a href="/live-chat-support" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-comments"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Live Chat Support</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Real-time chat support services with quick response times, personalized assistance, and professional communication to engage with your customers instantly and resolve their queries effectively.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Live Chat Support</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Real-time chat support services with quick response times, personalized assistance, and professional communication to engage with your customers instantly and resolve their queries effectively.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Technical Support */}
           <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <div className="card h-100 border-0" style={{
-              ...styles.proCardModern,
-              transform: 'translateY(0)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-            }}>
-              <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                <div style={styles.icon}>
-                  <i className="fas fa-tools"></i>
+            <a href="/technical-support" style={{textDecoration: 'none', width: '100%'}}>
+              <div className="card h-100 border-0" style={{
+                ...styles.proCardModern,
+                transform: 'translateY(0)',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
+              }}>
+                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                  <div style={styles.icon}>
+                    <i className="fas fa-tools"></i>
+                  </div>
+                  <h5 className="card-title" style={styles.cardTitle}>Technical Support</h5>
+                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
+                    Expert technical assistance for troubleshooting, product support, and system maintenance. Our skilled team ensures smooth operation of your technical infrastructure and swift resolution of technical issues.
+                  </p>
                 </div>
-                <h5 className="card-title" style={styles.cardTitle}>Technical Support</h5>
-                <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                  Expert technical assistance for troubleshooting, product support, and system maintenance. Our skilled team ensures smooth operation of your technical infrastructure and swift resolution of technical issues.
-                </p>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>

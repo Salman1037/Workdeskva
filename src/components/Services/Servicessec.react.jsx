@@ -57,7 +57,7 @@ const Servicessec = () => {
         </div>
         <div className="row g-4 justify-content-center">
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/ai-ml" className="text-decoration-none w-100 h-100">
+            <a href="/ai-ml" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0" style={{
                 ...styles.proCardModern,
                 transform: 'translateY(0)',
@@ -80,7 +80,7 @@ const Servicessec = () => {
             </a>
           </div>
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/dedicated-developer" className="text-decoration-none w-100 h-100">
+            <a href="/dedicated-developer" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
                 <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
                   <i className="fas fa-code" style={styles.icon}></i>
@@ -91,7 +91,7 @@ const Servicessec = () => {
             </a>
           </div>
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/devops-cloud" className="text-decoration-none w-100 h-100">
+            <a href="/devops-cloud" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
                 <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
                   <i className="fas fa-cloud" style={styles.icon}></i>
@@ -102,7 +102,7 @@ const Servicessec = () => {
             </a>
           </div>
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/qa-testing" className="text-decoration-none w-100 h-100">
+            <a href="/qa-testing" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
                 <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
                   <i className="fas fa-vial" style={styles.icon}></i>
@@ -113,7 +113,7 @@ const Servicessec = () => {
             </a>
           </div>
           <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/services/project-management" className="text-decoration-none w-100 h-100">
+            <a href="/project-management" className="text-decoration-none w-100 h-100">
               <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
                 <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
                   <i className="fas fa-tasks" style={styles.icon}></i>

@@ -23,6 +23,24 @@ import Blogpage from './pages/BlogPage';
 import Serviceoffer from './pages/Blogs/services-offered-in-customer-support';
 import Alookup from './pages/Blogs/A-look-at-a-virtual-assistants-work-desk-setup';
 import Areview from './pages/Blogs/A-review-of-trustworthy-admin-support-service';
+import AIMl from './pages/services/Ai-ml';
+import Dedicateddevolper from './pages/services/Dedicated-developer';
+import DevopsCloud from './pages/services/devops-cloud';
+import QATesting from './pages/services/qa-testing';
+import ProjectManagement from './pages/services/project-management';
+import EmailMarketing from './pages/services/email-marketing';
+import SeoOptimization from './pages/services/seo-optimization';
+import EcommerceMarketing from './pages/services/ecommerce-marketing';
+import ContentWriting from './pages/services/content-writing';
+import ResearchReport from './pages/services/research-report';
+import AdminSupport from './pages/services/admin-support';
+import CustomerSupport from './pages/services/customer-support';
+import LiveChatSupport from './pages/services/live-chat-support';
+import TechnicalSupport from './pages/services/technical-support';
+import RemoteTeamScaling from './pages/services/remote-team-scaling';
+import HireDedicatedTeam from './pages/services/hire-dedicated-team';
+import TalentVettingProcess from './pages/services/talent-vetting-process';
+import Onboarding from './pages/services/onboarding';
 function App() {
   return (
     <div className="App">
@@ -49,6 +67,25 @@ function App() {
         <Route path="/services-offered-in-customer-support" element={<Serviceoffer />} />
         <Route path="/a-look-at-a-virtual-assistants-work-desk-setup" element={<Alookup />} />
         <Route path="/a-review-of-trustworthy-admin-support-service" element={<Areview />} />
+        <Route path="/Ai-ml" element={<AIMl />} />
+        <Route path="/Dedicated-developer" element={<Dedicateddevolper />} />
+        <Route path="/devops-cloud" element={<DevopsCloud />} />
+        <Route path="/qa-testing" element={<QATesting />} />
+        <Route path="/project-management" element={<ProjectManagement />} />
+        <Route path="/email-marketing" element={<EmailMarketing />} />
+        <Route path="/seo-optimization" element={<SeoOptimization />} />
+        <Route path="/ecommerce-marketing" element={<EcommerceMarketing />} />
+        <Route path="/content-writing" element={<ContentWriting />} />
+        <Route path="/research-report" element={<ResearchReport />} />
+        <Route path="/admin-support" element={<AdminSupport />} />
+        <Route path="/customer-support" element={<CustomerSupport />} />
+        <Route path="/live-chat-support" element={<LiveChatSupport />} />
+        <Route path="/technical-support" element={<TechnicalSupport />} />
+        <Route path="/remote-team-scaling" element={<RemoteTeamScaling />} />
+        <Route path="/hire-dedicated-team" element={<HireDedicatedTeam />} />
+        <Route path="/talent-vetting-process" element={<TalentVettingProcess />} />
+        <Route path="/onboarding" element={<Onboarding />} />
+
 
 
 
