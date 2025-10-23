@@ -1,128 +1,4 @@
 
-// import React, { useState, useEffect } from 'react';
-// import { MorphingText } from './animate-ui/primitives/texts/morphing';
-// import { color } from 'framer-motion';
-// const heroTexts = [
-//   'Match your Ambition',
-//   'How the World Hires Talent',
-//   'Your Remote Staffing Partner',
-// ];
-
-// const remoteStaffingCard = {
-//   mainCard: {
-//     icon: 'fas fa-user-tie',
-//     title: 'IT Consulting',
-//     description: 'Get expert advice to optimize your technology and processes. Our remote consultants help you stay ahead.'
-//   }
-// };
-
-
-
-// function Hero() {
-//   const [activeIndex, setActiveIndex] = useState(0);
-//   const [isAnimating, setIsAnimating] = useState(false);
-//   // If last hero text, show remote staffing card, else show matching service card
-//   const isRemoteStaffing = activeIndex === heroTexts.length - 1;
-//   // const activeService = isRemoteStaffing ? remoteStaffingCard : services[activeIndex];
-
-//   // useEffect(() => {
-//   //   const interval = setInterval(() => {
-//   //     setIsAnimating(true);
-//   //     setTimeout(() => {
-//   //       setActiveIndex((current) => (current + 1) % services.length);
-//   //       setIsAnimating(false);
-//   //     }, 100);
-//   //   }, 3000);
-//   //   return () => clearInterval(interval);
-//   // }, []);
-
-//   return (
-//     <section className="hero_section">
-//       <div className="container">
-//         <div className="row align-items-center">
-//           {/* Left Content */}
-//           <div className="col-lg-6">
-//             <div className="hero_content">
-//               <div className="hero_badge">
-//                 <i className="fas fa-star"></i>
-//                 <span>Excellence in Virtual Solutions</span>
-//               </div>
-              
-//               <h1 className="hero_title">
-//                 <MorphingText
-//                   text={heroTexts}
-//                   loop={true}
-//                   holdDelay={3000}
-//                   onTextChange={(index) => setActiveIndex(index)}
-//                 />
-//               </h1>
-//               <p className="hero_description">
-//                 From screening to onboarding, <b>workdeskva</b> helps you hire remote talent without the usual delays.
-//               </p>
-              
-//               <div className="hero_buttons">
-//                 <a href="#services" className="btn btn-primary">
-//                   <span className="btn_label" data-text="Get Started">Get Started</span>
-//                   <i className="btn_icon fas fa-arrow-right"></i>
-//                 </a>
-//                 <a href="#about" className="btn btn-outline-light">
-//                   <span className="btn_label" style={{color:'white'}} data-text="Learn More">Learn More</span>
-//                 </a>
-//               </div>
-              
-//               <div className="hero_trust_indicator">
-//                 {/* <div className="trust_rating">
-//                   <div className="rating_stars">
-//                     <i className="fas fa-star"></i>
-//                     <i className="fas fa-star"></i>
-//                     <i className="fas fa-star"></i>
-//                     <i className="fas fa-star"></i>
-//                     <i className="fas fa-star"></i>
-//                   </div>
-//                   <span className="rating_text">Excellent</span>
-//                 </div> */}
-//                 <div className="trust_badge">
-//                   <i className="fas fa-shield-check"></i>
-//                   <span>Trusted by 500+ Companies</span>
-//                 </div>
-//               </div>
-//             </div>
-//           </div>
-          
-            
-//           <div className="col-lg-6">
-//             <div className="hero_cards_wrapper" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '450px' }}>
-//               {!isAnimating && (
-//                 <img
-//                   key={activeIndex}
-//                   src={isRemoteStaffing ? '/images/hero/card_bg.jpg' : '/images/hero/hero_gif.gif'}
-//                   alt="hero visual"
-//                   style={{
-//                     width: '100%',
-//                     maxWidth: '800px',
-//                     height: 'auto',
-//                     borderRadius: '20px',
-//                     objectFit: 'cover',
-                   
-//                   }}
-//                 />
-//               )}
-//               <div className="floating_shapes">
-//                 <div className="shape shape_1"></div>
-//                 <div className="shape shape_2"></div>
-//                 <div className="shape shape_3"></div>
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-// export default Hero;
-
-
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
@@ -162,15 +38,6 @@ const MorphingText = ({ text, loop = true, holdDelay = 3000, onTextChange }) => 
   );
 };
 
-// const remoteStaffingCard = {
-//   mainCard: {
-//     icon: 'fas fa-user-tie',
-//     title: 'IT Consulting',
-//     description: 'Get expert advice to optimize your technology and processes. Our remote consultants help you stay ahead.'
-//   }
-// };
-
-// Squares Background Component
 const Squares = ({
   direction = 'diagonal',
   speed = 0.5,
@@ -381,8 +248,9 @@ function Hero() {
                   onTextChange={(index) => setActiveIndex(index)}
                 />
               </h1>
+              
               <p className="hero_description">
-                From screening to onboarding, <b>workdeskva</b> helps you hire remote talent without the usual delays.
+                From screening to onboarding, <b>work</b>Desk Va helps you hire remote talent without the usual delays.
               </p>
               
               <div className="hero_buttons">

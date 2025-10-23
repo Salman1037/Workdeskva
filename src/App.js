@@ -1,7 +1,9 @@
 
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
+import { HelmetProvider, Helmet } from 'react-helmet-async';
 import Home from './pages/Home';
 import About from './pages/About';
+import pageMetaData from './constants/metaData';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Pricing from './pages/Pricing';
@@ -41,16 +43,45 @@ import RemoteTeamScaling from './pages/services/remote-team-scaling';
 import HireDedicatedTeam from './pages/services/hire-dedicated-team';
 import TalentVettingProcess from './pages/services/talent-vetting-process';
 import Onboarding from './pages/services/onboarding';
+
+import NotFound from './pages/NotFound';
 function App() {
+  const location = useLocation();
+  const hideShell = location && location.pathname === '/hirenow';
+  
+  // Function to get current page meta data
+  const getCurrentPageMeta = () => {
+    const path = location.pathname.replace('/', '');
+    
+    // If the path exists in our metadata, return it directly
+    if (pageMetaData[path]) {
+      return pageMetaData[path];
+    }
+
+    // Default cases
+    if (path === '') return pageMetaData.home;
+    
+    // If no matching metadata is found, return the notFound metadata
+    return pageMetaData.notFound;
+  };
+
+  const currentMeta = getCurrentPageMeta();
+
   return (
-    <div className="App">
-      <ScrollToTop />
-      <Header />
+    <HelmetProvider>
+      <div className="App">
+        <Helmet>
+          <title>{currentMeta.title}</title>
+          <meta name="description" content={currentMeta.description} />
+        </Helmet>
+        <ScrollToTop />
+        {!hideShell && <Header />}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/Pricing" element={<Pricing />} />
         <Route path="/contact" element={<Contact />} />
+    
         <Route path="/Aisoftware" element={<Aisoftware />} />
         <Route path="/Digitalmarkiting" element={<Digitalmarkiting />} />
         <Route path="/Adminsupport" element={<Adminsupport />} />
@@ -85,14 +116,17 @@ function App() {
         <Route path="/hire-dedicated-team" element={<HireDedicatedTeam />} />
         <Route path="/talent-vetting-process" element={<TalentVettingProcess />} />
         <Route path="/onboarding" element={<Onboarding />} />
+        {/* Catch-all 404 route - must be last */}
+        <Route path="*" element={<NotFound />} />
 
 
 
 
 
       </Routes>
-      <Footer />
+      {!hideShell && <Footer />}
     </div>
+    </HelmetProvider>
   );
 }
 

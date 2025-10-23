@@ -6,17 +6,7 @@ import 'swiper/css/autoplay';
 import { Autoplay } from 'swiper/modules';
 import SwiperCore from 'swiper';
 SwiperCore.use([Autoplay]);
-// Removed imports for logos, using public paths directly in the clientLogos array
-// import logo99Estimators from '../../public/assets/images/clients/99Estimators.png';
-// import logoAiprognoza from '../../public/assets/images/clients/aiprognoza-logo.png';
-// import logoFitnessfirst from '../../public/assets/images/clients/Fitnessfirst-logo.png';
-// import logoHBS from '../../public/assets/images/clients/HBS-logo.png';
-// import logoHealthYoga from '../../public/assets/images/clients/HealthYoga-logo.png';
-// import logoRevex from '../../public/assets/images/clients/revex.jpg';
-// import logoSiteMaker from '../../public/assets/images/clients/SiteMaker-Logo.png';
-// import logoVoiceboost from '../../public/assets/images/clients/Voiceboost ai logo.png';
-// import logoWecodes from '../../public/assets/images/clients/wecodes-logo.png';
-// import logoRevexPng from '../../public/assets/images/clients/revex .png';
+
 
 
 const clientLogos = [

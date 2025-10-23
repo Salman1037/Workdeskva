@@ -1,165 +1,111 @@
 import React from 'react';
 
 const Digitalsec = () => {
-  const styles = {
-    proCardModern: {
-      borderRadius: '20px',
-      transition: 'all 0.3s ease-in-out',
-      background: '#fff',
-      padding: '2rem',
-      border: 'none',
-      height: '100%',
-      cursor: 'pointer'
-    },
-    icon: {
-      fontSize: '48px',
-      color: '#0066FF',
-      marginBottom: '25px',
-      background: 'rgba(0, 102, 255, 0.1)',
-      width: '90px',
-      height: '90px',
-      borderRadius: '50%',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      transition: 'all 0.3s ease'
-    },
-    cardTitle: {
-      color: '#1a2a33',
-      fontSize: '22px',
-      fontWeight: '700',
-      marginBottom: '1rem'
-    }
+ const services = [
+  {
+    id: 1,
+    title: 'Email Marketing',
+    desc: 'Design and send engaging email campaigns that convert. We help build subscriber lists, automate workflows, and boost engagement for higher ROI.',
+    icon: 'fas fa-envelope',
+    href: '/email-marketing'
+  },
+  {
+    id: 2,
+    title: 'SEO Optimization',
+    desc: 'Increase your website’s visibility with proven SEO strategies. We improve rankings, optimize content, and drive steady organic traffic growth.',
+    icon: 'fas fa-search',
+    href: '/seo-optimization'
+  },
+  {
+    id: 3,
+    title: 'E-commerce Services',
+    desc: 'Enhance your online store’s sales performance with tailored marketing solutions, from product optimization to seamless checkout experiences.',
+    icon: 'fas fa-shopping-cart',
+    href: '/ecommerce-marketing'
+  },
+  {
+    id: 4,
+    title: 'Content Writing',
+    desc: 'Engage readers with professional, SEO-friendly content. Our writers craft blogs, articles, and web copy that attract and convert audiences.',
+    icon: 'fas fa-pen',
+    href: '/content-writing'
+  },
+  {
+    id: 5,
+    title: 'Research and Reporting',
+    desc: 'Get clear, data-driven insights with detailed analytics and reports. We track KPIs, study competitors, and help you make smarter marketing decisions.',
+    icon: 'fas fa-chart-line',
+    href: '/research-report'
+  }
+];
+
+
+  const avatarStyle = {
+    width: 90,
+    height: 90,
+    borderRadius: '50%',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    fontSize: 34,
+    background: 'var(--bs-primary-bg-subtle, rgba(0,123,255,0.08))',
+    color: 'var(--bs-primary, #0066FF)',
+    overflow: 'hidden'
+  };
+
+  const titleStyle = {
+    color: 'var(--bs-dark, #1a2a33)',
+    fontSize: '1.125rem',
+    fontWeight: 700,
+    marginTop: 12
+  };
+
+  const descStyle = {
+    color: 'var(--bs-body-color, #4A5568)',
+    lineHeight: 1.75,
+    marginTop: 8,
+    fontSize: '0.95rem',
+    display: '-webkit-box',
+    WebkitLineClamp: 2,
+    WebkitBoxOrient: 'vertical',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis'
   };
 
   return (
-    <section className=" bg-light position-relative" style={{
-        overflow: "hidden",
-        // background: 'linear-gradient(180deg, #F7FAFC 0%, #ffffff 100%)',
-        padding: '100px 0 70px'
-      }}>
-      <div className="container position-relative" style={{zIndex: 1}}>
-        <div className="text-center mb-5">
-          <h2 className="mb-4 fw-bold" style={{
-            color: "#1a2a33",
-            fontSize: '2.5rem',
-            marginBottom: '1.5rem'
-          }}>Digital Marketing Services</h2>
-          <p className="lead" style={{
-            color: "#4A5568",
-            maxWidth: "700px",
-            margin: "0 auto 3rem",
-            lineHeight: '1.8',
-            fontSize: '1.125rem'
-          }}>
-            Boost your online presence with our comprehensive digital marketing solutions. We help you reach your target audience and drive measurable results for your business.
-          </p>
-        </div>
-        <div className="row g-4 justify-content-center">
-          {/* Email Marketing */}
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/email-marketing" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-envelope"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Email Marketing</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Create engaging email campaigns that convert. We help you build subscriber lists, design compelling newsletters, and automate your email marketing for maximum ROI.
-                  </p>
-                </div>
-              </div>
-            </a>
-          </div>
+    <section className="insurance-roles-section" style={{padding: '60px 0', background: '#fff'}}>
+      <div className="container-fluid" style={{padding: '0 120px'}}>
+        <h2 className="insurance-roles-title" style={{textAlign: 'center', fontFamily: 'var(--bs-heading-font-family)', fontSize: '2rem', color: 'var(--bs-dark)', fontWeight: 700, marginBottom: 10}}>Digital Marketing Services</h2>
+        <p className="insurance-roles-subtitle" style={{textAlign: 'center', color: 'var(--bs-body-color)', marginBottom: 40}}>Boost your online presence with our comprehensive digital marketing solutions. We help you reach your target audience and drive measurable results for your business.</p>
 
-          {/* SEO Optimization */}
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/seo-optimization" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-search"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>SEO Optimization</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Improve your search engine rankings with our comprehensive SEO services. We optimize your website, content, and technical elements to increase organic traffic.
-                  </p>
+        <div className="insurance-roles-list row g-0" style={{gap: 20}}>
+          {services.map((s, idx) => (
+            <div key={s.id} className="insurance-role-item col-12" style={{marginBottom: 0}}>
+              <a href={s.href} className="text-decoration-none d-flex w-100" style={{gap: 18, alignItems: 'center', padding: '18px 0'}} aria-label={`Open ${s.title}`}>
+                <div className="insurance-role-avatar" style={avatarStyle} aria-hidden>
+                  <i className={s.icon} aria-hidden style={{fontSize: 28}}></i>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* E-commerce Services */}
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/ecommerce-marketing" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-shopping-cart"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>E-commerce Services</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Boost your online store's performance with our e-commerce marketing solutions. From product listings to checkout optimization, we help increase sales.
-                  </p>
+                <div style={{flex: '0 0 320px', minWidth: 0}}>
+                  <div className="insurance-role-title" style={{...titleStyle, fontSize: '1.25rem', lineHeight: '1.1', overflowWrap: 'break-word', wordBreak: 'break-word'}}>{s.title}</div>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* Content Writing */}
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/content-writing" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-pen"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Content Writing</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Engage your audience with compelling content. Our expert writers create SEO-friendly blog posts, articles, website copy, and marketing materials that drive results.
-                  </p>
+                <div style={{flex: '1 1 auto', padding: '0 20px'}}>
+                  <div className="insurance-role-about" style={descStyle}>{s.desc}</div>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* Research and Reporting */}
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/research-report" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-chart-line"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Research and Reporting</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Make data-driven decisions with our comprehensive analytics and reporting. We track KPIs, analyze competitors, and provide actionable marketing insights.
-                  </p>
+                <div style={{flex: '0 0 48px', display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+                  <span style={{border: '2px solid var(--bs-primary, #0066FF)', borderRadius: '50%', width: 36, height: 36, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: 'var(--bs-primary, #0066FF)'}} aria-hidden>
+                    <i className="fas fa-arrow-right" style={{fontSize: 12}}></i>
+                  </span>
                 </div>
-              </div>
-            </a>
-          </div>
+              </a>
+
+              {idx < services.length - 1 && (
+                <hr style={{border: 0, borderTop: '1px solid #e8e8e8', margin: 0}} />
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import CompanyInfo from '../../components/CompanyInfo';
 
 const StartupsAndEntrepreneurIndustry = () => {
 const canvasRef = useRef(null);
@@ -284,6 +285,7 @@ const canvasRef = useRef(null);
               </div>
             </div>
           </div>
+          <CompanyInfo/>
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">

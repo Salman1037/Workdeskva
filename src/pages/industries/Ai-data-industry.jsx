@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import CompanyInfo from '../../components/CompanyInfo';
 const Aidataindustry = () => {
  const canvasRef = useRef(null);
     const mousePosRef = useRef(null);
@@ -283,10 +284,11 @@ const Aidataindustry = () => {
               </div>
             </div>
           </div>
+           <CompanyInfo />
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Benefits of Workdeskva's Vetted Remote Talent</h2>
+                <h2 className="heading_text">Benefits of Workdeskva Vetted Remote Talent</h2>
               </div>
             </div>
           </div>
@@ -375,6 +377,7 @@ const Aidataindustry = () => {
           </div>
         </div>
      </section>
+    
     </div>
   );
 };

@@ -67,54 +67,56 @@ const Form = () => {
               ))}
             </ul>
 
-            {/* Pricing Table */}
-            <table
-              style={{
-                width: "100%",
-                borderCollapse: "collapse",
-                marginTop: 30,
-                fontSize: 15,
-              }}
-            >
-              <thead>
-                <tr style={{ backgroundColor: "#23a1ab", color: "#fff" }}>
-                  <th style={{ padding: 12 }}>Role Type</th>
-                  <th style={{ padding: 12 }}>In-House Cost (Est.)</th>
-                  <th style={{ padding: 12 }}>Your Cost</th>
-                  <th style={{ padding: 12 }}>Savings</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ backgroundColor: "#f1f1f1" }}>
-                  <td style={{ padding: 12 }}>Software Engineer</td>
-                  <td style={{ padding: 12 }}>$8,000/mo</td>
-                  <td style={{ padding: 12 }}>$2,000/mo</td>
-                  <td
-                    style={{
-                      padding: 12,
-                      color: "#198754",
-                      fontWeight: "bold",
-                    }}
-                  >
-                    75%
-                  </td>
-                </tr>
-                <tr style={{ backgroundColor: "#fff" }}>
-                  <td style={{ padding: 12 }}>QA Specialist</td>
-                  <td style={{ padding: 12 }}>$5,000/mo</td>
-                  <td style={{ padding: 12 }}>$1,250/mo</td>
-                  <td
-                    style={{
-                      padding: 12,
-                      color: "#198754",
-                      fontWeight: "bold",
-                    }}
-                  >
-                    75%
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          {/* Pricing Table (Hourly Cost Only) */}
+<table
+  style={{
+    width: "100%",
+    borderCollapse: "collapse",
+    marginTop: 30,
+    fontSize: 15,
+  }}
+>
+  <thead>
+    <tr style={{ backgroundColor: "#23a1ab", color: "#fff" }}>
+      <th style={{ padding: 12 }}>Role Type</th>
+      <th style={{ padding: 12 }}>In-House Cost (Est.)</th>
+      <th style={{ padding: 12 }}>Your Cost</th>
+      <th style={{ padding: 12 }}>Savings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{ backgroundColor: "#f1f1f1" }}>
+      <td style={{ padding: 12 }}>Software Engineer</td>
+      <td style={{ padding: 12 }}>$50/hr</td>
+      <td style={{ padding: 12 }}>$15/hr</td>
+      <td
+        style={{
+          padding: 12,
+          color: "#198754",
+          fontWeight: "bold",
+        }}
+      >
+        70%
+      </td>
+    </tr>
+
+    <tr style={{ backgroundColor: "#fff" }}>
+      <td style={{ padding: 12 }}>QA Specialist</td>
+      <td style={{ padding: 12 }}>$31/hr</td>
+      <td style={{ padding: 12 }}>$9/hr</td>
+      <td
+        style={{
+          padding: 12,
+          color: "#198754",
+          fontWeight: "bold",
+        }}
+      >
+        70%
+      </td>
+    </tr>
+  </tbody>
+</table>
+
           </div>
         </div>
       </section>

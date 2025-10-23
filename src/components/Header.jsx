@@ -70,7 +70,7 @@ function Header() {
       <header className="site_header site_header_1">
   <div className="header_top text-center">
     <div className="container">
-      <p className="m-0">Top 1% Remote Talent &amp; Virtual Teams — Save up to 75% On Hiring Costs While We Scale Your Success Remotely. <Link to="/contact"><u>Start Saving Today</u> <i className="fa-solid fa-angle-right" /></Link></p>
+      <p className="m-0">Top 1% Remote Talent &amp; Virtual Teams — Save up to 70% On Hiring Costs While We Scale Your Success Remotely. <Link to="/contact"><u>Start Saving Today</u> <i className="fa-solid fa-angle-right" /></Link></p>
     </div>
   </div>
   <div className={`header_bottom stricky ${isMobileMenuOpen ? 'mobile-menu-open' : ''}`}>
@@ -170,14 +170,14 @@ function Header() {
                             </div>
                           </div>
                           <ul className="btns_group p-0 unordered_list justify-content-start">
-                            <li>
+                            {/* <li>
                               <Link className="btn btn-primary" to="/services">
                                 <span className="btn_label" data-text="All Services">All Services</span>
                                 <span className="btn_icon">
                                   <i className="fa-solid fa-arrow-up-right" />
                                 </span>
                               </Link>
-                            </li>
+                            </li> */}
                           </ul>
                         </div>
                       </div>

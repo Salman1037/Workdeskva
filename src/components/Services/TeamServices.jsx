@@ -1,145 +1,104 @@
 import React from 'react';
 
 const TeamServices = () => {
-  const styles = {
-    proCardModern: {
-      borderRadius: '20px',
-      transition: 'all 0.3s ease-in-out',
-      background: '#fff',
-      padding: '2rem',
-      border: 'none',
-      height: '100%',
-      cursor: 'pointer'
-    },
-    icon: {
-      fontSize: '48px',
-      color: '#0066FF',
-      marginBottom: '25px',
-      background: 'rgba(0, 102, 255, 0.1)',
-      width: '90px',
-      height: '90px',
-      borderRadius: '50%',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      transition: 'all 0.3s ease'
-    },
-    cardTitle: {
-      color: '#1a2a33',
-      fontSize: '22px',
-      fontWeight: '700',
-      marginBottom: '1rem'
-    }
+const services = [
+  {
+    id: 1,
+    title: 'Remote Team Scaling',
+    desc: 'Expand your team quickly with our flexible remote staffing solutions. Scale up or down as needed while maintaining productivity and cost efficiency.',
+    icon: 'fas fa-chart-line',
+    href: '/remote-team-scaling'
+  },
+  {
+    id: 2,
+    title: 'Hire Dedicated Team',
+    desc: 'Build a dedicated team that works exclusively on your projects. Our professionals align with your goals to deliver consistent quality and reliable results.',
+    icon: 'fas fa-users',
+    href: '/hire-dedicated-team'
+  },
+  {
+    id: 3,
+    title: 'Talent Vetting Process',
+    desc: 'We follow a strict screening process, including technical tests and background checks, to ensure only top-tier, qualified professionals join your team.',
+    icon: 'fas fa-check-circle',
+    href: '/talent-vetting-process'
+  },
+  {
+    id: 4,
+    title: '48 Hours Onboarding',
+    desc: 'Start your project fast with team onboarding in just 48 hours. Our streamlined process ensures a smooth setup and immediate productivity.',
+    icon: 'fas fa-clock',
+    href: '/onboarding'
+  }
+];
+
+
+  const avatarStyle = {
+    width: 90,
+    height: 90,
+    borderRadius: '50%',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    fontSize: 34,
+    background: 'var(--bs-primary-bg-subtle, rgba(0,123,255,0.08))',
+    color: 'var(--bs-primary, #0066FF)',
+    overflow: 'hidden'
+  };
+
+  const titleStyle = {
+    color: 'var(--bs-dark, #1a2a33)',
+    fontSize: '1.125rem',
+    fontWeight: 700,
+    marginTop: 12
+  };
+
+  const descStyle = {
+    color: 'var(--bs-body-color, #4A5568)',
+    lineHeight: 1.75,
+    marginTop: 8,
+    fontSize: '0.95rem',
+    display: '-webkit-box',
+    WebkitLineClamp: 2,
+    WebkitBoxOrient: 'vertical',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis'
   };
 
   return (
-    <section className="section_space position-relative" style={{
-      overflow: "hidden",
-      background: 'linear-gradient(180deg, #F7FAFC 0%, #ffffff 100%)',
-      padding: '100px 0 120px'
-    }}>
-      <div className="container position-relative" style={{zIndex: 1}}>
-        <div className="text-center mb-5">
-          <h2 className="mb-4 fw-bold" style={{
-            color: "#1a2a33",
-            fontSize: '2.5rem',
-            marginBottom: '1.5rem'
-          }}>Team Building Excellence</h2>
-          <p className="lead" style={{
-            color: "#4A5568",
-            maxWidth: "700px",
-            margin: "0 auto 3rem",
-            lineHeight: '1.8',
-            fontSize: '1.125rem'
-          }}>
-            Fast, efficient, and reliable team building solutions for your business success
-          </p>
-        </div>
+    <section className="insurance-roles-section" style={{padding: '60px 0', background: '#fff'}}>
+      <div className="container-fluid" style={{padding: '0 120px'}}>
+        <h2 className="insurance-roles-title" style={{textAlign: 'center', fontFamily: 'var(--bs-heading-font-family)', fontSize: '2rem', color: 'var(--bs-dark)', fontWeight: 700, marginBottom: 10}}>Team Building Excellence</h2>
+        <p className="insurance-roles-subtitle" style={{textAlign: 'center', color: 'var(--bs-body-color)', marginBottom: 40}}>Fast, efficient, and reliable team building solutions for your business success</p>
 
-        <div className="row g-4 justify-content-center">
-          {/* Remote Team Scaling */}
-          <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <a href="/remote-team-scaling" style={{textDecoration: 'none', width: '100%'}}>
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-chart-line"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Remote Team Scaling</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Scale your team efficiently with our flexible remote staffing solutions. Add top talent quickly and adjust team size based on your project needs, ensuring optimal resource utilization.
-                  </p>
+        <div className="insurance-roles-list row g-0" style={{gap: 20}}>
+          {services.map((s, idx) => (
+            <div key={s.id} className="insurance-role-item col-12" style={{marginBottom: 0}}>
+              <a href={s.href} className="text-decoration-none d-flex w-100" style={{gap: 18, alignItems: 'center', padding: '18px 0'}} aria-label={`Open ${s.title}`}>
+                <div className="insurance-role-avatar" style={avatarStyle} aria-hidden>
+                  <i className={s.icon} aria-hidden style={{fontSize: 28}}></i>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* Hire Dedicated Team */}
-          <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <a href="/hire-dedicated-team" style={{textDecoration: 'none', width: '100%'}}>
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-users"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Hire Dedicated Team</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Get a fully committed team working exclusively on your projects. Our dedicated teams integrate seamlessly with your workflow, bringing expertise and dedication to achieve your goals.
-                  </p>
+                <div style={{flex: '0 0 320px', minWidth: 0}}>
+                  <div className="insurance-role-title" style={{...titleStyle, fontSize: '1.25rem', lineHeight: '1.1', overflowWrap: 'break-word', wordBreak: 'break-word'}}>{s.title}</div>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* Talent Vetting Process */}
-          <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <a href="/talent-vetting-process" style={{textDecoration: 'none', width: '100%'}}>
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-check-circle"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>Talent Vetting Process</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Rigorous screening process to ensure only the best talent joins your team. Technical assessments, communication skills evaluation, and background checks guarantee high-quality professionals.
-                  </p>
+                <div style={{flex: '1 1 auto', padding: '0 20px'}}>
+                  <div className="insurance-role-about" style={descStyle}>{s.desc}</div>
                 </div>
-              </div>
-            </a>
-          </div>
 
-          {/* 48 Hours Onboarding */}
-          <div className="col-md-6 col-lg-6 d-flex align-items-stretch">
-            <a href="/onboarding" style={{textDecoration: 'none', width: '100%'}}>
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)'
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-clock"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>48 Hours Onboarding</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Quick and efficient team deployment within 48 hours. Our streamlined onboarding process ensures your team is ready to start contributing to your projects immediately.
-                  </p>
+                <div style={{flex: '0 0 48px', display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+                  <span style={{border: '2px solid var(--bs-primary, #0066FF)', borderRadius: '50%', width: 36, height: 36, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: 'var(--bs-primary, #0066FF)'}} aria-hidden>
+                    <i className="fas fa-arrow-right" style={{fontSize: 12}}></i>
+                  </span>
                 </div>
-              </div>
-            </a>
-          </div>
+              </a>
+
+              {idx < services.length - 1 && (
+                <hr style={{border: 0, borderTop: '1px solid #e8e8e8', margin: 0}} />
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>

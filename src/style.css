@@ -1,5 +1,6 @@
 
 
+
 @charset "UTF-8";
 
 
@@ -7338,4 +7339,37 @@ Responsive For Mobile & Tablet Devices
     line-height: 1.2;
     /* margin-bottom: 20px; */
     text-align: left;
+}
+/* WorkDeskVa Brand Link and Tooltip Styles */
+.workdeskva-link {
+  background-color: #219ba6;
+  color: #fff !important;
+  border-radius: 6px;
+  padding: 2px 8px;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1.1em;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+.workdeskva-link:hover {
+  /* background-color: #1995A2; */
+  /* color: #fff !important; */
+  text-decoration: none;
+}
+
+
+.workdeskva-brand {
+  font-weight: normal;
+}
+.workdeskva-bold {
+  font-weight: bold;
+  font-family: 'Axiforma Bold', Arial, sans-serif;
+}
+.workdeskva-normal {
+  font-weight: normal;
+  font-family: 'Axiforma Regular', Arial, sans-serif;
 }

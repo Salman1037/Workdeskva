@@ -10,16 +10,18 @@ import OurTechnologies from '../components/ourtechnologies';
 import Clientlogos from '../components/logosloop';
 import WorkProcess from '../components/Workprocess';
 // import Footer from '../components/Footer';
-import OurTeam from '../components/Ourteam';
+// import OurTeam from '../components/Ourteam';
 
 import Testimonial from '../components/Testimonial';
 import Form from '../components/form';
 import Blog from '../components/Blog';
 
+
 function Home() {
   return (
     <div>
       <Hero />
+ 
       <WhyHireWithWorkdeskVA />
       <CountUpStats />
       <GetToKnowWorkDeskVA />
@@ -31,7 +33,7 @@ function Home() {
       <Clientlogos />
       <HireService />
       <Testimonial />
-      <OurTeam />
+      {/* <OurTeam /> */}
       <Form/>
       
     </div>

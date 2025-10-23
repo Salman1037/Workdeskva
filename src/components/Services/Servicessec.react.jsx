@@ -1,128 +1,116 @@
 import React from 'react';
 
 const Servicessec = () => {
-  const styles = {
-    proCardModern: {
-      borderRadius: '20px',
-      transition: 'all 0.3s ease-in-out',
-      background: '#fff',
-      padding: '2rem',
-      border: 'none',
-      height: '100%',
-      cursor: 'pointer'
-    },
-    icon: {
-      fontSize: '48px',
-      color: '#0066FF',
-      marginBottom: '25px',
-      background: 'rgba(0, 102, 255, 0.1)',
-      width: '90px',
-      height: '90px',
-      borderRadius: '50%',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      transition: 'all 0.3s ease'
-    },
-    cardTitle: {
-      color: '#1a2a33',
-      fontSize: '22px',
-      fontWeight: '700',
-      marginBottom: '1rem'
-    }
+const services = [
+  {
+    id: 1,
+    title: 'AI / Machine Learning Engineers',
+    desc: 'Our AI and ML experts build smart solutions that automate workflows, analyze data, and help your business make better, faster decisions.',
+    icon: 'fas fa-robot',
+    href: '/ai-ml'
+  },
+  {
+    id: 2,
+    title: 'Dedicated Developers',
+    desc: 'Hire skilled developers who work as part of your team to build secure, scalable, and high-performing web or mobile applications.',
+    icon: 'fas fa-code',
+    href: '/dedicated-developer'
+  },
+  {
+    id: 3,
+    title: 'DevOps & Cloud Engineers',
+    desc: 'We optimize your cloud setup and automate deployments to improve performance, reduce downtime, and ensure smooth development operations.',
+    icon: 'fas fa-cloud',
+    href: '/devops-cloud'
+  },
+  {
+    id: 4,
+    title: 'QA & Testing Engineers',
+    desc: 'Our QA team performs detailed manual and automated testing to find issues early, ensure quality, and deliver reliable software every time.',
+    icon: 'fas fa-vial',
+    href: '/qa-testing'
+  },
+  {
+    id: 5,
+    title: 'Project Management',
+    desc: 'Certified project managers use agile methods to plan, track, and deliver your projects on time with clear communication and coordination.',
+    icon: 'fas fa-tasks',
+    href: '/project-management'
+  }
+];
+
+
+  const avatarStyle = {
+    width: 90,
+    height: 90,
+    borderRadius: '50%',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    fontSize: 34,
+    background: 'var(--bs-primary-bg-subtle, rgba(0,123,255,0.08))',
+    color: 'var(--bs-primary, #0066FF)',
+    overflow: 'hidden'
   };
 
+  const titleStyle = {
+    color: 'var(--bs-dark, #1a2a33)',
+    fontSize: '1.125rem',
+    fontWeight: 700,
+    marginTop: 12
+  };
+
+  const descStyle = {
+    color: 'var(--bs-body-color, #4A5568)',
+    lineHeight: 1.75,
+    marginTop: 8,
+    fontSize: '0.95rem'
+    ,
+    display: '-webkit-box',
+    WebkitLineClamp: 2,
+    WebkitBoxOrient: 'vertical',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis'
+  };
+
+
   return (
-    <section className=" bg-light position-relative" style={{
-        overflow: "hidden",
-        // background: 'linear-gradient(180deg, #F7FAFC 0%, #ffffff 100%)',
-        padding: '100px 0 70px'
-      }}>
-      <div className="container position-relative" style={{zIndex: 1}}>
-        <div className="text-center mb-5">
-          <h2 className="mb-4 fw-bold" style={{
-            color: "#1a2a33",
-            fontSize: '2.5rem',
-            marginBottom: '1.5rem'
-          }}>What We Offer</h2>
-          <p className="lead" style={{
-            color: "#4A5568",
-            maxWidth: "700px",
-            margin: "0 auto 3rem",
-            lineHeight: '1.8',
-            fontSize: '1.125rem'
-          }}>
-            Our Software & AI Services connect you with top-tier remote professionals, each specializing in a critical area of modern technology. Explore our offerings below to see how we can help you innovate, automate, and accelerate your business growth.
-          </p>
-        </div>
-        <div className="row g-4 justify-content-center">
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/ai-ml" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0" style={{
-                ...styles.proCardModern,
-                transform: 'translateY(0)',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.08)',
-                ':hover': {
-                  transform: 'translateY(-10px)',
-                  boxShadow: '0 20px 40px rgba(0,0,0,0.12)'
-                }
-              }}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <div style={styles.icon}>
-                    <i className="fas fa-robot"></i>
-                  </div>
-                  <h5 className="card-title" style={styles.cardTitle}>AI / Machine Learning Engineers</h5>
-                  <p className="card-text" style={{color: '#4A5568', lineHeight: '1.8', fontSize: '1rem'}}>
-                    Our AI/ML experts design, build, and deploy intelligent systems tailored to your business needs. From predictive analytics to natural language processing and computer vision, we help you unlock new insights and automate complex tasks for greater efficiency and innovation.
-                  </p>
+    <section className="insurance-roles-section" style={{padding: '60px 0', background: '#fff'}}>
+      {/* use container-fluid so section can span full width and avoid unwanted right-side whitespace */}
+  <div className="container-fluid" style={{padding: '0 120px'}}>
+        <h2 className="insurance-roles-title" style={{textAlign: 'center', fontFamily: 'var(--bs-heading-font-family)', fontSize: '2rem', color: 'var(--bs-dark)', fontWeight: 700, marginBottom: 10}}>What We Offer</h2>
+        <p className="insurance-roles-subtitle" style={{textAlign: 'center', color: 'var(--bs-body-color)', marginBottom: 40}}>Our Software & AI Services connect you with top-tier remote professionals, each specializing in a critical area of modern technology. Explore our offerings below to see how we can help you innovate, automate, and accelerate your business growth.</p>
+
+        <div className="insurance-roles-list row g-0" style={{gap: 20}}>
+          {services.map((s, idx) => (
+            <div key={s.id} className="insurance-role-item col-12" style={{marginBottom: 0}}>
+              <a href={s.href} className="text-decoration-none d-flex w-100" style={{gap: 18, alignItems: 'center', padding: '18px 0'}} aria-label={`Open ${s.title}`}>
+                <div className="insurance-role-avatar" style={avatarStyle} aria-hidden>
+                  <i className={s.icon} aria-hidden style={{fontSize: 28}}></i>
                 </div>
-              </div>
-            </a>
-          </div>
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/dedicated-developer" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <i className="fas fa-code" style={styles.icon}></i>
-                  <h5 className="card-title mb-2" style={styles.cardTitle}>Dedicated Developers</h5>
-                  <p className="card-text mb-0">Hire experienced web, mobile, and backend developers who work as an extension of your team. We deliver robust, scalable, and secure software solutions—customized to your requirements and delivered on time.</p>
+
+                {/* reduce title column to encourage wrapping into two lines */}
+                <div style={{flex: '0 0 320px', minWidth: 0}}>
+                  <div className="insurance-role-title" style={{...titleStyle, fontSize: '1.25rem', lineHeight: '1.1', overflowWrap: 'break-word', wordBreak: 'break-word'}}>{s.title}</div>
                 </div>
-              </div>
-            </a>
-          </div>
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/devops-cloud" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <i className="fas fa-cloud" style={styles.icon}></i>
-                  <h5 className="card-title mb-2" style={styles.cardTitle}>DevOps & Cloud Engineers</h5>
-                  <p className="card-text mb-0">Our DevOps and cloud specialists streamline your development pipeline, automate deployments, and manage cloud infrastructure. We ensure your systems are secure, scalable, and always available—so you can focus on growth.</p>
+
+                <div style={{flex: '1 1 auto', padding: '0 20px'}}>
+                  <div className="insurance-role-about" style={descStyle}>{s.desc}</div>
                 </div>
-              </div>
-            </a>
-          </div>
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/qa-testing" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <i className="fas fa-vial" style={styles.icon}></i>
-                  <h5 className="card-title mb-2" style={styles.cardTitle}>QA & Testing Engineers</h5>
-                  <p className="card-text mb-0">Our QA professionals provide comprehensive manual and automated testing services. We help you deliver flawless products by identifying bugs early, ensuring security, and maintaining the highest quality standards.</p>
+
+                <div style={{flex: '0 0 48px', display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+                  <span style={{border: '2px solid var(--bs-primary, #0066FF)', borderRadius: '50%', width: 36, height: 36, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: 'var(--bs-primary, #0066FF)'}} aria-hidden>
+                    <i className="fas fa-arrow-right" style={{fontSize: 12}}></i>
+                  </span>
                 </div>
-              </div>
-            </a>
-          </div>
-          <div className="col-md-6 col-lg-4 d-flex align-items-stretch">
-            <a href="/project-management" className="text-decoration-none w-100 h-100">
-              <div className="card h-100 border-0 shadow" style={styles.proCardModern}>
-                <div className="card-body text-center d-flex flex-column align-items-center justify-content-center">
-                  <i className="fas fa-tasks" style={styles.icon}></i>
-                  <h5 className="card-title mb-2" style={styles.cardTitle}>Project Management</h5>
-                  <p className="card-text mb-0">Our certified project managers use agile and proven methodologies to keep your software and AI projects on track. We handle planning, communication, and delivery—so you get results on time and within budget, every time.</p>
-                </div>
-              </div>
-            </a>
-          </div>
+              </a>
+
+              {/* separator line */}
+              {idx < services.length - 1 && (
+                <hr style={{border: 0, borderTop: '1px solid #e8e8e8', margin: 0}} />
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>

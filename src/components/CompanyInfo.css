@@ -1,0 +1,82 @@
+.company-info-container {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+}
+
+.company-info-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.company-info-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.company-info-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(to right, #007bff, #00bcd4);
+}
+
+.company-info-text {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.company-info-text p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #666;
+}
+
+.hire-now-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: linear-gradient(to right, #007bff, #00bcd4);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.hire-now-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .company-info-container {
+        padding: 60px 0;
+    }
+
+    .company-info-title {
+        font-size: 2rem;
+    }
+
+    .company-info-text p {
+        font-size: 1rem;
+    }
+
+    .hire-now-button {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+}

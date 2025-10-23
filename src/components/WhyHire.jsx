@@ -16,9 +16,11 @@ const WhyHireWithWorkdeskVA = () => {
         <section className="why-hire-section pt-100 pb-70">
             <div className="container">
                 <div className="section-title text-center mb-5">
-                    <h2>Why Hire With WorkdeskVA</h2>
+                    <h2>
+                        Why Hire With <a href="/" className="workdeskva-link" ><span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-normal">DeskVa</span></span></a>
+                    </h2>
                     <p className="mb-0">
-                        Solve your most pressing workforce challenges with WorkdeskVA – your trusted remote staffing partner. We connect you with bilingual,
+                        Solve your most pressing workforce challenges with WorkDeskVa  your trusted remote staffing partner. We connect you with bilingual,
                         pre-vetted, and industry-trained professionals ready to deliver results from day one.
                     </p>
                 </div>
@@ -107,5 +109,10 @@ const WhyHireWithWorkdeskVA = () => {
         </section>
     );
 };
+
+
+// Add workdeskva-link CSS for special styling
+// You can move this to your main CSS file if preferred
+// Styles moved to style.css for better maintainability and site branding
 
 export default WhyHireWithWorkdeskVA;

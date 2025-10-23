@@ -1,5 +1,6 @@
 
 import React, { useEffect, useRef } from 'react';
+import CompanyInfo from '../../components/CompanyInfo';
 
 const ECommerceAndRetailIndustry = () => {
 
@@ -286,10 +287,11 @@ const ECommerceAndRetailIndustry = () => {
               </div>
             </div>
           </div>
+          <CompanyInfo/>
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Benefits of Workdeskva's E‑commerce & Retail Talent</h2>
+                <h2 className="heading_text">Benefits of WorkDesk Va E‑commerce & Retail Talent</h2>
               </div>
             </div>
           </div>
