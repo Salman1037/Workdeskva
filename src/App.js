@@ -13,14 +13,14 @@ import Digitalmarkiting from './pages/services/Digitalmarkiting';
 import Adminsupport from './pages/services/Adminsupport';
 import TeamServices from './pages/services/Teamservices';
 import Aidataindustry from './pages/industries/Ai-data-industry';
-import It_and_software from './pages/industries/It-and-software-industry';
+import ItAndSoftware from './pages/industries/It-and-software-industry';
 import Contact from './pages/contact';
-import E_commerce_and_retail_industry from './pages/industries/e-commerce-and-retail-industry';
-import Education_and_coaching_industry from './pages/industries/education-and-coaching-industry';
-import Healthcare_and_wellness_industry from './pages/industries/healthcare-and-wellness-industry';
-import Marketing_and_advertising_industry from './pages/industries/marketing-and-advertising-industry';
-import Real_estate_industry from './pages/industries/real-estate-industry';
-import Startups_and_entrepreneur_industry from './pages/industries/startups-and-entrepreneur-industry';
+import ECommerceAndRetailIndustry from './pages/industries/e-commerce-and-retail-industry';
+import EducationAndCoachingIndustry from './pages/industries/education-and-coaching-industry';
+import HealthcareAndWellnessIndustry from './pages/industries/healthcare-and-wellness-industry';
+import MarketingAndAdvertisingIndustry from './pages/industries/marketing-and-advertising-industry';
+import RealEstateIndustry from './pages/industries/real-estate-industry';
+import StartupsAndEntrepreneurIndustry from './pages/industries/startups-and-entrepreneur-industry';
 import Blogpage from './pages/BlogPage';
 import Serviceoffer from './pages/Blogs/services-offered-in-customer-support';
 import Alookup from './pages/Blogs/A-look-at-a-virtual-assistants-work-desk-setup';
@@ -87,13 +87,13 @@ function App() {
         <Route path="/Adminsupport" element={<Adminsupport />} />
         <Route path="/TeamServices" element={<TeamServices />} />
         <Route path="/Ai-data-industry" element={<Aidataindustry />} />
-        <Route path="/It-and-software-industry" element={<It_and_software />} />
-        <Route path="/E-commerce-and-retail-industry" element={<E_commerce_and_retail_industry />} />
-        <Route path="/Education-and-coaching-industry" element={<Education_and_coaching_industry />} />
-        <Route path="/Healthcare-and-wellness-industry" element={<Healthcare_and_wellness_industry />} />
-        <Route path="/Marketing-and-advertising-industry" element={<Marketing_and_advertising_industry />} />
-        <Route path="/Real-estate-industry" element={<Real_estate_industry />} />
-        <Route path="/Startups-and-entrepreneur-industry" element={<Startups_and_entrepreneur_industry />} />
+  <Route path="/It-and-software-industry" element={<ItAndSoftware />} />
+  <Route path="/E-commerce-and-retail-industry" element={<ECommerceAndRetailIndustry />} />
+  <Route path="/Education-and-coaching-industry" element={<EducationAndCoachingIndustry />} />
+  <Route path="/Healthcare-and-wellness-industry" element={<HealthcareAndWellnessIndustry />} />
+  <Route path="/Marketing-and-advertising-industry" element={<MarketingAndAdvertisingIndustry />} />
+  <Route path="/Real-estate-industry" element={<RealEstateIndustry />} />
+  <Route path="/Startups-and-entrepreneur-industry" element={<StartupsAndEntrepreneurIndustry />} />
         <Route path="/blog" element={<Blogpage />} />
         <Route path="/services-offered-in-customer-support" element={<Serviceoffer />} />
         <Route path="/a-look-at-a-virtual-assistants-work-desk-setup" element={<Alookup />} />
