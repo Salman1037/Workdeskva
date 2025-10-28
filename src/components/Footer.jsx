@@ -4,7 +4,7 @@ import React from 'react';
 const Footer = () => {
 	return (
 	
-      <footer className="site_footer footer_layout_1">
+  <footer className="site_footer footer_layout_1">
   <div className="content_box" style={{backgroundImage: 'url("assets/images/shapes/bg_pattern_3.svg")'}}>
     <div className="container">
       <div className="diract_contact_links text-white">
@@ -186,55 +186,6 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          {/* <div class="col-lg-2 col-md-6 col-sm-6">
-            <div class="footer_widget">
-              <h3 class="footer_info_title">Product</h3>
-              <ul class="icon_list unordered_list_block">
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      Case Studies
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      Our Pricing
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      Features
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      Overview
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      New Releases
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#!">
-                    <span class="icon_list_text">
-                      Solutions
-                    </span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div> */}
         </div>
       </div>
     </div>
