@@ -141,14 +141,15 @@ const Aisoftware = () => {
       overflow: 'hidden',
       width: '100%',
       maxWidth: '100vw',
-      position: 'relative'
+      position: 'relative',
+         paddingTop: '130px'
     }}>
       <div style={{ 
         margin: 0, 
         padding: 0, 
         overflow: 'hidden',
         width: '100%',
-        height: '100vh',
+        height: '60vh',
         position: 'relative'
       }}>
         <canvas
@@ -217,7 +218,7 @@ const Aisoftware = () => {
         >
           <div className="container text-center text-white py-5" style={{ maxWidth: '100%', paddingLeft: 15, paddingRight: 15 }}>
             <h2 className="display-5 fw-bold mb-3" style={{color: '#fff'}}>
-              Partner with Workdeskva Elite AI Engineers
+              Partner with <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span> <span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> Elite AI Engineers
             </h2>
             <p className="lead mb-4" style={{maxWidth: 600, margin: 'auto'}}>
               Access our pool of specialized AI and software engineering talent. Get a dedicated remote team that brings innovation to your projects.

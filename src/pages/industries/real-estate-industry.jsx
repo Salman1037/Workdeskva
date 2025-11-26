@@ -139,14 +139,15 @@ const RealEstateIndustry = () => {
           overflow: 'hidden',
           width: '100%',
           maxWidth: '100vw',
-          position: 'relative'
+          position: 'relative',
+             paddingTop: '130px'
         }}>
           <div style={{ 
             margin: 0, 
             padding: 0, 
             overflow: 'hidden',
             width: '100%',
-            height: '100vh',
+            height: '60vh',
             position: 'relative'
           }}>
             <canvas
@@ -189,7 +190,7 @@ const RealEstateIndustry = () => {
                 maxWidth: '600px',
                 margin: '1rem auto 0'
               }}>
-                Empower Your Real Estate Business with Remote Experts from Workdeskva
+                Empower Your Real Estate Business with Remote Experts from <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span>
               </p>
             </div>
           </div>
@@ -203,7 +204,7 @@ const RealEstateIndustry = () => {
                 <div className="heading_block">
                   <h2 className="heading_text mb-4">Remote Staffing for Real Estate Success</h2>
                   <p className="heading_description mb-4">
-                    Workdeskva provides real estate agencies, brokers, and property managers with skilled remote professionals to streamline operations, manage listings, and enhance client engagement. Our flexible staffing solutions help you scale your business and focus on closing more deals.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> provides real estate agencies, brokers, and property managers with skilled remote professionals to streamline operations, manage listings, and enhance client engagement. Our flexible staffing solutions help you scale your business and focus on closing more deals.
                   </p>
                   <p className="heading_description mb-4">
                     From virtual assistants and transaction coordinators to marketing specialists and customer support, our vetted team handles the details so you can focus on growing your real estate portfolio. Let us help you deliver exceptional service and results.
@@ -288,7 +289,7 @@ const RealEstateIndustry = () => {
             <div className="row mt-5">
               <div className="col-lg-12">
                 <div className="heading_block mb-5">
-                  <h2 className="heading_text">Why Choose Workdeskva for Real Estate?</h2>
+                  <h2 className="heading_text">Why Choose <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> for Real Estate?</h2>
                 </div>
               </div>
             </div>

@@ -142,14 +142,14 @@ const ECommerceAndRetailIndustry = () => {
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+          paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -182,7 +182,7 @@ const ECommerceAndRetailIndustry = () => {
               maxWidth: '900px',
               margin: '0 auto'
             }}>
-              Workdeskva — Remote Staffing for E‑commerce & Retail
+              <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> — Remote Staffing for E‑commerce & Retail
             </h2>
             <p style={{
               color: '#ffffff',
@@ -206,7 +206,7 @@ const ECommerceAndRetailIndustry = () => {
               <div className="heading_block">
                 <h2 className="heading_text mb-4">Remote Teams for E‑commerce & Retail Operations</h2>
                 <p className="heading_description mb-4">
-                  Workdeskva provides vetted remote talent to support every stage of e‑commerce operations — from product cataloging and enrichment to order management and customer analytics. Reduce overhead while increasing throughput and accuracy.
+                  <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> provides vetted remote talent to support every stage of e‑commerce operations — from product cataloging and enrichment to order management and customer analytics. Reduce overhead while increasing throughput and accuracy.
                 </p>
                 <p className="heading_description mb-4">
                   Our remote teams include catalog managers, data specialists, QA reviewers, and fulfillment coordinators who follow your workflows and integrate with your platforms and third‑party tools.
@@ -247,7 +247,7 @@ const ECommerceAndRetailIndustry = () => {
                 </div>
                 <div className="mt-4">
                     <p className="heading_description">
-                    Workdeskva has partnered with e‑commerce brands and retailers to improve product discoverability, reduce returns, and streamline fulfillment. We adapt our remote teams to your platform (Shopify, Magento, marketplaces) and business rules.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> has partnered with e‑commerce brands and retailers to improve product discoverability, reduce returns, and streamline fulfillment. We adapt our remote teams to your platform (Shopify, Magento, marketplaces) and business rules.
                   </p>
                 </div>
                 <div className="row mt-4">
@@ -291,7 +291,7 @@ const ECommerceAndRetailIndustry = () => {
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Benefits of WorkDesk Va E‑commerce & Retail Talent</h2>
+                <h2 className="heading_text">Benefits of <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> E‑commerce & Retail Talent</h2>
               </div>
             </div>
           </div>

@@ -6,10 +6,10 @@ const CompanyInfo = () => {
     return (
         <div className="company-info-container">
             <div className="company-info-content">
-                <h2 className="company-info-title">Welcome to WorkDesk VA</h2>
+                <h2 className="company-info-title">Welcome to <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span></h2>
                 <div className="company-info-text">
                     <p>
-                        At WorkDesk VA, we are your trusted partner in digital transformation and business growth. 
+                        At <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>, we are your trusted partner in digital transformation and business growth. 
                         With our comprehensive suite of services including AI development, digital marketing, 
                         and dedicated team solutions, we help businesses thrive in the digital age.
                     </p>

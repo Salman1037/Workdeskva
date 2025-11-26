@@ -139,14 +139,14 @@ const Aidataindustry = () => {
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+           paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -179,7 +179,7 @@ const Aidataindustry = () => {
               maxWidth: '900px',
               margin: '0 auto'
             }}>
-              Workdeskva — Remote Staffing for AI & Data Teams
+              <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> — Remote Staffing for AI & Data Teams
             </h2>
             <p style={{
               color: '#ffffff',
@@ -203,7 +203,7 @@ const Aidataindustry = () => {
               <div className="heading_block">
                 <h2 className="heading_text mb-4">Remote Staffing for the AI & Data Industry</h2>
                 <p className="heading_description mb-4">
-                  Workdeskva supplies vetted remote talent who power AI product development — from data collection and annotation to model deployment and MLOps. Our flexible staffing solutions help you scale fast without the overhead of full-time hiring.
+                  <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> supplies vetted remote talent who power AI product development — from data collection and annotation to model deployment and MLOps. Our flexible staffing solutions help you scale fast without the overhead of full-time hiring.
                 </p>
                 <p className="heading_description mb-4">
                   We specialize in assembling remote teams of data engineers, data annotators, ML engineers, and QA specialists. Each team member is trained in secure data handling and industry best practices so your projects stay on track and compliant.
@@ -244,7 +244,7 @@ const Aidataindustry = () => {
                 </div>
                 <div className="mt-4">
                   <p className="heading_description">
-                    Workdeskva has supported AI and data teams across healthcare, finance, retail, and manufacturing. We tailor remote staffing and workflows to each industry's compliance and performance needs — from computer vision and NLP to forecasting and recommendation systems.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> has supported AI and data teams across healthcare, finance, retail, and manufacturing. We tailor remote staffing and workflows to each industry's compliance and performance needs — from computer vision and NLP to forecasting and recommendation systems.
                   </p>
                 </div>
                 <div className="row mt-4">
@@ -288,7 +288,7 @@ const Aidataindustry = () => {
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Benefits of Workdeskva Vetted Remote Talent</h2>
+                <h2 className="heading_text">Benefits of <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> Vetted Remote Talent</h2>
               </div>
             </div>
           </div>

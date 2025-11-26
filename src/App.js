@@ -43,6 +43,9 @@ import RemoteTeamScaling from './pages/services/remote-team-scaling';
 import HireDedicatedTeam from './pages/services/hire-dedicated-team';
 import TalentVettingProcess from './pages/services/talent-vetting-process';
 import Onboarding from './pages/services/onboarding';
+import PrivacyPolicy from './pages/privacy-policy';
+import Support from './pages/support';
+import RefundPolicy from './pages/Refund-policy';
 
 import NotFound from './pages/NotFound';
 function App() {
@@ -53,13 +56,18 @@ function App() {
   const getCurrentPageMeta = () => {
     const path = location.pathname.replace('/', '');
     
-    // If the path exists in our metadata, return it directly
-    if (pageMetaData[path]) {
-      return pageMetaData[path];
-    }
-
-    // Default cases
+    // If empty path, return home metadata
     if (path === '') return pageMetaData.home;
+    
+    // Try to find a case-insensitive match in the metadata
+    const metaDataKey = Object.keys(pageMetaData).find(
+      key => key.toLowerCase() === path.toLowerCase()
+    );
+    
+    // If a match is found, return its metadata
+    if (metaDataKey) {
+      return pageMetaData[metaDataKey];
+    }
     
     // If no matching metadata is found, return the notFound metadata
     return pageMetaData.notFound;
@@ -116,6 +124,9 @@ function App() {
         <Route path="/hire-dedicated-team" element={<HireDedicatedTeam />} />
         <Route path="/talent-vetting-process" element={<TalentVettingProcess />} />
         <Route path="/onboarding" element={<Onboarding />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/support" element={<Support />} />
+        <Route path="/refund-policy" element={<RefundPolicy />} />
         {/* Catch-all 404 route - must be last */}
         <Route path="*" element={<NotFound />} />
 

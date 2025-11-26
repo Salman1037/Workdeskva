@@ -1,10 +1,5 @@
 import React, { useState } from "react";
 
-// Single-file React component converting the provided HTML page
-// - Keeps original markup structure and class names so you can keep your CSS
-// - Uses React state to implement accordions (no Bootstrap JS required)
-// - Replaces FontAwesome icons with simple inline SVGs to avoid external deps
-// - Keeps image paths exactly as in your original project
 
 export default function AIMl() {
   const [processOpen, setProcessOpen] = useState(0); // index of open process item

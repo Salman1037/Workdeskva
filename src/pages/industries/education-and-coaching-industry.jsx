@@ -140,14 +140,14 @@ const EducationAndCoachingIndustry = () => {
          overflow: 'hidden',
          width: '100%',
          maxWidth: '100vw',
-         position: 'relative'
+            paddingTop: '130px'
        }}>
          <div style={{ 
            margin: 0, 
            padding: 0, 
            overflow: 'hidden',
            width: '100%',
-           height: '100vh',
+           height: '60vh',
            position: 'relative'
          }}>
            <canvas
@@ -180,7 +180,7 @@ const EducationAndCoachingIndustry = () => {
                maxWidth: '900px',
                margin: '0 auto'
              }}>
-               Workdeskva — Remote Staffing for Education & Coaching
+               <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> — Remote Staffing for Education & Coaching
              </h2>
              <p style={{
                color: '#ffffff',
@@ -204,7 +204,7 @@ const EducationAndCoachingIndustry = () => {
                <div className="heading_block">
                  <h2 className="heading_text mb-4">Remote Teams for Education & Coaching</h2>
                  <p className="heading_description mb-4">
-                   Workdeskva provides vetted remote talent to support education teams — from course design and content creation to learner support and assessment operations. Scale your offerings without increasing permanent headcount.
+                  <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> provides vetted remote talent to support education teams — from course design and content creation to learner support and assessment operations. Scale your offerings without increasing permanent headcount.
                  </p>
                  <p className="heading_description mb-4">
                    Our remote experts include instructional designers, content editors, LMS administrators, and tutoring coordinators who work within your pedagogical framework and tech stack.
@@ -245,7 +245,7 @@ const EducationAndCoachingIndustry = () => {
                  </div>
                  <div className="mt-4">
                    <p className="heading_description">
-                     Workdeskva has partnered with training providers, universities, and coaching programs to deliver high-quality learning at scale. We adapt remote teams to LMS platforms, accreditation requirements, and learning outcomes.
+                     <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>has partnered with training providers, universities, and coaching programs to deliver high-quality learning at scale. We adapt remote teams to LMS platforms, accreditation requirements, and learning outcomes.
                    </p>
                  </div>
                  <div className="row mt-4">
@@ -289,7 +289,7 @@ const EducationAndCoachingIndustry = () => {
            <div className="row mt-5">
              <div className="col-lg-12">
                <div className="heading_block mb-5">
-                <h2 className="heading_text">Benefits of WorkDesk Va Education & Coaching Talent</h2>
+                <h2 className="heading_text">Benefits of <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> Education & Coaching Talent</h2>
                </div>
              </div>
            </div>

@@ -140,14 +140,14 @@ const Contact = () => {
          overflow: 'hidden',
          width: '100%',
          maxWidth: '100vw',
-         position: 'relative'
+            paddingTop: '130px'
        }}>
          <div style={{ 
            margin: 0, 
            padding: 0, 
            overflow: 'hidden',
            width: '100%',
-           height: '100vh',
+           height: '60vh',
            position: 'relative'
          }}>
            <canvas
@@ -227,7 +227,7 @@ const Contact = () => {
               <div className="contact-info pe-lg-4">
                 <h2 className="section-title mb-4">Contact Us</h2>
                 <p className="text-muted mb-5">
-                  Ready to transform your business with our expert virtual assistance? 
+                  Ready to transform your business with <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> expert virtual assistance? 
                   Reach out to us through any of these channels, and we'll respond within 24 hours.
                 </p>
 
@@ -274,7 +274,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h5 className="mb-1">24/7 Support</h5>
-                      <p className="mb-0 text-muted">+1 (800) WORKDESK</p>
+                      <p className="mb-0 text-muted">+1 (800) WORKDESK-VA</p>
                     </div>
                   </div>
 

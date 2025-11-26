@@ -140,14 +140,14 @@ const HealthcareAndWellnessIndustry = () => {
          overflow: 'hidden',
          width: '100%',
          maxWidth: '100vw',
-         position: 'relative'
+            paddingTop: '130px'
        }}>
          <div style={{ 
            margin: 0, 
            padding: 0, 
            overflow: 'hidden',
            width: '100%',
-           height: '100vh',
+           height: '60vh',
            position: 'relative'
          }}>
            <canvas
@@ -180,7 +180,7 @@ const HealthcareAndWellnessIndustry = () => {
               maxWidth: '800px',
               margin: '0 auto'
             }}>
-              Workdeskva — Remote Staffing for Healthcare & Wellness
+              <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> — Remote Staffing for Healthcare & Wellness
             </h2>
             <p style={{
               color: '#ffffff',
@@ -204,7 +204,7 @@ const HealthcareAndWellnessIndustry = () => {
                <div className="heading_block">
                  <h2 className="heading_text mb-4">Remote Clinical & Wellness Support</h2>
                  <p className="heading_description mb-4">
-                   Workdeskva provides remote teams skilled in healthcare operations — from medical record processing and coding to telehealth coordination and patient outreach. We help healthcare providers reduce administrative burden while maintaining compliance and patient privacy.
+                   <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> provides remote teams skilled in healthcare operations — from medical record processing and coding to telehealth coordination and patient outreach. We help healthcare providers reduce administrative burden while maintaining compliance and patient privacy.
                  </p>
                  <p className="heading_description mb-4">
                    Our specialists include medical coders, clinical data analysts, telehealth schedulers, and QA reviewers who follow HIPAA-compliant workflows and integrate with your EHR and practice management systems.
@@ -245,7 +245,7 @@ const HealthcareAndWellnessIndustry = () => {
                  </div>
                  <div className="mt-4">
                    <p className="heading_description">
-                     Workdeskva partners with clinics, telehealth providers, and wellness organizations to deliver secure, compliant remote staffing solutions. We adapt to your clinical workflows and regulatory requirements to protect patients and support care teams.
+                     <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> partners with clinics, telehealth providers, and wellness organizations to deliver secure, compliant remote staffing solutions. We adapt to your clinical workflows and regulatory requirements to protect patients and support care teams.
                    </p>
                  </div>
                  <div className="row mt-4">
@@ -289,7 +289,7 @@ const HealthcareAndWellnessIndustry = () => {
            <div className="row mt-5">
              <div className="col-lg-12">
                <div className="heading_block mb-5">
-                 <h2 className="heading_text">Benefits of WorkDesk Va Healthcare & Wellness Talent</h2>
+                 <h2 className="heading_text">Benefits of <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> Healthcare & Wellness Talent</h2>
                </div>
              </div>
            </div>

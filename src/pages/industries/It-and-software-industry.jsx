@@ -140,14 +140,15 @@ const It_and_software = () => {
          overflow: 'hidden',
          width: '100%',
          maxWidth: '100vw',
-         position: 'relative'
+         position: 'relative',
+            paddingTop: '130px'
        }}>
          <div style={{ 
            margin: 0, 
            padding: 0, 
            overflow: 'hidden',
            width: '100%',
-           height: '100vh',
+           height: '60vh',
            position: 'relative'
          }}>
            <canvas
@@ -180,7 +181,7 @@ const It_and_software = () => {
                maxWidth: '800px',
                margin: '0 auto'
              }}>
-               Workdeskva — Remote Staffing for IT & Software Teams
+               <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span> <span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> — Remote Staffing for IT & Software Teams
              </h2>
              <p style={{
                color: '#ffffff',
@@ -204,7 +205,7 @@ const It_and_software = () => {
                <div className="heading_block">
                  <h2 className="heading_text mb-4">Remote Teams for IT & Software Development</h2>
                  <p className="heading_description mb-4">
-                   Workdeskva provides vetted remote engineers and technical teams to accelerate product development, support platform reliability, and augment your in-house capabilities without long hiring cycles.
+                   <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> provides vetted remote engineers and technical teams to accelerate product development, support platform reliability, and augment your in-house capabilities without long hiring cycles.
                  </p>
                  <p className="heading_description mb-4">
                    Our talent spans frontend and backend development, DevOps/SRE, QA and test automation, and technical product support. We integrate with your CI/CD, code review, and project workflows to deliver results fast and securely.
@@ -246,7 +247,7 @@ const It_and_software = () => {
                  </div>
                  <div className="mt-4">
                    <p className="heading_description">
-                     Workdeskva has partnered with startups and enterprises across industries to build and maintain robust software platforms. We provide secure, compliant remote staffing solutions that adapt to your tech stack and delivery model.
+                     <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> has partnered with startups and enterprises across industries to build and maintain robust software platforms. We provide secure, compliant remote staffing solutions that adapt to your tech stack and delivery model.
                    </p>
                  </div>
                  <div className="row mt-4">
@@ -290,7 +291,7 @@ const It_and_software = () => {
            <div className="row mt-5">
              <div className="col-lg-12">
                <div className="heading_block mb-5">
-                 <h2 className="heading_text">Benefits of WorkDesk Va IT & Software Talent</h2>
+                 <h2 className="heading_text">Benefits of <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> IT & Software Talent</h2>
                </div>
              </div>
            </div>

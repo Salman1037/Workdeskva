@@ -23,7 +23,7 @@ const CeoMessage = () => {
                     <div className="col-lg-8">
                         <div className="ceo-content">
                             <p className="message">
-                                "At Work Desk VA, we believe in transforming how businesses operate in the digital age. Our commitment to connecting exceptional talent with forward-thinking companies has created countless success stories. We're not just providing staffing solutions; we're building lasting partnerships that drive growth and innovation."
+                                "At <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>, we believe in transforming how businesses operate in the digital age. Our commitment to connecting exceptional talent with forward-thinking companies has created countless success stories. We're not just providing staffing solutions; we're building lasting partnerships that drive growth and innovation."
                             </p>
                             <div className="ceo-signature">
                                 <h4>John Smith</h4>

@@ -27,7 +27,7 @@ const BlogPage = () => {
       title: "A Look at a Virtual Assistant’s Work-Desk Setup",
       excerpt:
         "Companies look for new ways to work faster, spend less and outperform the competition. A smart desk setup is step one.",
-      author: "Work Desk Team",
+      author: "WorkDesk VA Team",
       date: "2025-09-20",
       image: "/assets/images/blog/virtual-assistants-work-desk-setup.jpg",
       categories: ["Remote Work"],
@@ -37,7 +37,7 @@ const BlogPage = () => {
       slug: "a-review-of-trustworthy-admin-support-service",
       title: "A Review of Trustworthy Admin Support Service",
       excerpt:
-        " Because businesses are choosing more flexible, digital, and economical ways to run, Work Desk VAs are key for managing daily operations.",
+        " Because businesses are choosing more flexible, digital, and economical ways to run, WorkDesk VA experts are key for managing daily operations.",
       author: "John Doe",
       date: "2025-08-15",
       image: "/assets/images/blog/admin-support-service.jpg",
@@ -231,14 +231,14 @@ const BlogPage = () => {
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+          paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -274,7 +274,7 @@ const BlogPage = () => {
                   lineHeight: '1.1',
                   textAlign: 'center'
                 }}>
-                  About Workdeskva
+                  About <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span>
                 </h2>
                 <div style={{
                   display: 'flex',
@@ -292,7 +292,7 @@ const BlogPage = () => {
                     margin: 0,
                     lineHeight: '1.6'
                   }}>
-                    Workdeskva connects businesses with top remote talent worldwide, providing flexible and reliable staffing solutions.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> connects businesses with top remote talent worldwide, providing flexible and reliable staffing solutions.
                   </p>
                   <p style={{
                     color: '#ffffff',

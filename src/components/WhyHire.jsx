@@ -1,5 +1,7 @@
 import React, { useEffect } from 'react';
 import WOW from 'wowjs';
+import { Link } from 'react-router-dom';
+import { logoBlack } from '../constants/images';
 
 
 const WhyHireWithWorkdeskVA = () => {
@@ -17,10 +19,10 @@ const WhyHireWithWorkdeskVA = () => {
             <div className="container">
                 <div className="section-title text-center mb-5">
                     <h2>
-                        Why Hire With <a href="/" className="workdeskva-link" ><span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-normal">DeskVa</span></span></a>
+                        Why Hire With <Link to="/" ><img src={logoBlack} alt="WorkDesk VA Logo" style={{height: '40px', display: 'inline-block', marginLeft: '8px'}} /></Link>
                     </h2>
                     <p className="mb-0">
-                        Solve your most pressing workforce challenges with WorkDeskVa  your trusted remote staffing partner. We connect you with bilingual,
+                        Solve your most pressing workforce challenges with <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> — your trusted remote staffing partner. We connect you with bilingual,
                         pre-vetted, and industry-trained professionals ready to deliver results from day one.
                     </p>
                 </div>

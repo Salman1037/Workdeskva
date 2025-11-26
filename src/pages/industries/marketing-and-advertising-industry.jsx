@@ -140,14 +140,15 @@ const MarketingAndAdvertisingIndustry = () => {
          overflow: 'hidden',
          width: '100%',
          maxWidth: '100vw',
-         position: 'relative'
+         position: 'relative',
+            paddingTop: '130px'
        }}>
          <div style={{ 
            margin: 0, 
            padding: 0, 
            overflow: 'hidden',
            width: '100%',
-           height: '100vh',
+           height: '60vh',
            position: 'relative'
          }}>
            <canvas
@@ -190,7 +191,7 @@ const MarketingAndAdvertisingIndustry = () => {
                maxWidth: '600px',
                margin: '1rem auto 0'
              }}>
-              Amplify Your Brand with Remote Marketing Experts from Workdeskva
+              Amplify Your Brand with Remote Marketing Experts from <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span>
              </p>
            </div>
          </div>
@@ -204,7 +205,7 @@ const MarketingAndAdvertisingIndustry = () => {
                 <div className="heading_block">
                   <h2 className="heading_text mb-4">Elevate Your Marketing with Remote Talent</h2>
                   <p className="heading_description mb-4">
-                    Workdeskva connects you with skilled marketing and advertising professionals who work remotely to boost your campaigns, manage your brand, and drive measurable results. Our team supports agencies and in-house marketing departments with flexible, scalable staffing solutions tailored to your needs.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> connects you with skilled marketing and advertising professionals who work remotely to boost your campaigns, manage your brand, and drive measurable results. Our team supports agencies and in-house marketing departments with flexible, scalable staffing solutions tailored to your needs.
                   </p>
                   <p className="heading_description mb-4">
                     From digital marketing and content creation to campaign analytics and social media management, our experts handle the details so you can focus on creative strategy and business growth. Let us help you maximize your marketing ROI with reliable, vetted remote staff.
@@ -289,7 +290,7 @@ const MarketingAndAdvertisingIndustry = () => {
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Why Choose Workdeskva for Marketing & Advertising?</h2>
+                <h2 className="heading_text">Why Choose <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> for Marketing & Advertising?</h2>
               </div>
             </div>
           </div>

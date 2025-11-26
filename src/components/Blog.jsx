@@ -108,7 +108,7 @@ function Blog() {
             </div>
             <h3 className="blog_post_title">
               <a href="/blog">
-                A Look at a Virtual Assistant's Work-Desk Setup
+                A Look at a Virtual Assistant's WorkDesk Setup
               </a>
             </h3>
             <a className="btn_unfill" href="/blog">

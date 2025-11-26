@@ -1,37 +1,18 @@
-// Define the base URL for assets
-const ASSETS_BASE = '/assets/images';
+// Logo
+export const logoBlack = '/images/site_logo/logo_black.png';
 
-// Site Logo
-const logoBlack = `${ASSETS_BASE}/site_logo/logo_black.png`;
-
-// Hire Talent Icons
-const aiSoftwareIcon = `${ASSETS_BASE}/icons 1/ai-software.svg`;
-const marketingAdvertisingIcon = `${ASSETS_BASE}/icons 1/marketing-advertising.svg`;
-const technicalSupportIcon = `${ASSETS_BASE}/icons 1/technical-support.svg`;
-const teamStaffingIcon = `${ASSETS_BASE}/icons 1/team-staffing-1.svg`;
+// Service Icons (using existing industry SVGs as placeholders)
+export const aiSoftwareIcon = '/images/icons/icon_code.svg';
+export const marketingAdvertisingIcon = '/images/icons/marketing-industry.svg';
+export const technicalSupportIcon = '/images/icons/icon_headphone.svg';
+export const teamStaffingIcon = '/images/icons/icon_users.svg';
 
 // Industry Icons
-const aiIndustryIcon = `${ASSETS_BASE}/icons/ai-industry.svg`;
-const webDevIndustryIcon = `${ASSETS_BASE}/icons/web-dev-industry.svg`;
-const startupIndustryIcon = `${ASSETS_BASE}/icons/startup-industry.svg`;
-const educationIndustryIcon = `${ASSETS_BASE}/icons/education-industry.svg`;
-const marketingIndustryIcon = `${ASSETS_BASE}/icons/marketing-industry.svg`;
-const healthcareIndustryIcon = `${ASSETS_BASE}/icons/healthcare-industry.svg`;
-const realEstateIndustryIcon = `${ASSETS_BASE}/icons/real-estate-industry.svg`;
-const ecommerceIndustryIcon = `${ASSETS_BASE}/icons/ecommerce-industry.svg`;
-
-export {
-    logoBlack,
-    aiSoftwareIcon,
-    marketingAdvertisingIcon,
-    technicalSupportIcon,
-    teamStaffingIcon,
-    aiIndustryIcon,
-    webDevIndustryIcon,
-    startupIndustryIcon,
-    educationIndustryIcon,
-    marketingIndustryIcon,
-    healthcareIndustryIcon,
-    realEstateIndustryIcon,
-    ecommerceIndustryIcon
-};
+export const aiIndustryIcon = '/images/icons/ai-industry.svg';
+export const webDevIndustryIcon = '/images/icons/web-dev-industry.svg';
+export const startupIndustryIcon = '/images/icons/startup-industry.svg';
+export const educationIndustryIcon = '/images/icons/education-industry.svg';
+export const marketingIndustryIcon = '/images/icons/marketing-industry.svg';
+export const healthcareIndustryIcon = '/images/icons/healthcare-industry.svg';
+export const realEstateIndustryIcon = '/images/icons/real-estate-industry.svg';
+export const ecommerceIndustryIcon = '/images/icons/ecommerce-industry.svg';

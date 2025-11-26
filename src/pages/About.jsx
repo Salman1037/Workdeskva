@@ -1,6 +1,4 @@
 import React, { useEffect, useRef } from 'react';
-// import GetToKnowEdge from '../components/GetToKnowEdge';
-// import Ourteam from '../components/Ourteam';
 import CountUpStats from '../components/CountUpStats';
 import Testimonial from '../components/Testimonial';
 import MissionVision from '../components/MissionVision';
@@ -147,14 +145,15 @@ const About = () => {
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+        position: 'relative',
+        paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -188,7 +187,7 @@ const About = () => {
                   margin: '0 auto',
                   textAlign: 'center'
                 }}>
-                  About Workdeskva
+                  About <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span>
                 </h2>
                 <div style={{
                   display: 'flex',
@@ -207,7 +206,7 @@ const About = () => {
                     lineHeight: '1.6',
                     fontWeight: 400
                   }}>
-                    Workdeskva connects businesses with top remote talent, offering flexible and reliable staffing solutions.
+                    <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span> <span className="workdeskva-va">VA</span></span> connects businesses with top remote talent, offering flexible and reliable staffing solutions.
                   </p>
                   <p style={{
                     color: '#ffffff',
@@ -225,8 +224,7 @@ const About = () => {
           </div>
         </div>
 
-      {/* Get To Know Edge Section */}
-      {/* <GetToKnowEdge /> */}
+
 
       {/* Mission & Vision Section */}
       <MissionVision />

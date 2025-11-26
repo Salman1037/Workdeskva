@@ -145,14 +145,15 @@ const Pricing = () => {
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+        position: 'relative',
+        paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -185,7 +186,7 @@ const Pricing = () => {
               maxWidth: '900px',
               margin: '0 auto'
             }}>
-              Workdeskva Remote Staffing Pricing
+              <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span> <span className="workdeskva-light">Desk</span> <span>VA</span></span> Remote Staffing Pricing
             </h2>
             <p style={{
               color: '#ffffff',

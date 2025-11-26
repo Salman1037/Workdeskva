@@ -140,14 +140,15 @@ const canvasRef = useRef(null);
         overflow: 'hidden',
         width: '100%',
         maxWidth: '100vw',
-        position: 'relative'
+        position: 'relative',
+           paddingTop: '130px'
       }}>
         <div style={{ 
           margin: 0, 
           padding: 0, 
           overflow: 'hidden',
           width: '100%',
-          height: '100vh',
+          height: '60vh',
           position: 'relative'
         }}>
           <canvas
@@ -190,7 +191,7 @@ const canvasRef = useRef(null);
               maxWidth: '600px',
               margin: '1rem auto 0'
             }}>
-              Accelerate Your Startup with Remote Talent from Workdeskva
+              Accelerate Your Startup with Remote Talent from <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span> <span className="workdeskva-light">Desk</span> <span>VA</span></span>
             </p>
           </div>
         </div>
@@ -204,7 +205,7 @@ const canvasRef = useRef(null);
               <div className="heading_block">
                 <h2 className="heading_text mb-4">Remote Staffing for Startup Growth</h2>
                 <p className="heading_description mb-4">
-                  Workdeskva empowers startups and entrepreneurs with flexible, remote staffing solutions. Our vetted professionals help you scale quickly, manage operations, and focus on innovation—without the overhead of traditional hiring.
+                  <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> empowers startups and entrepreneurs with flexible, remote staffing solutions. Our vetted professionals help you scale quickly, manage operations, and focus on innovation—without the overhead of traditional hiring.
                 </p>
                 <p className="heading_description mb-4">
                   From virtual assistants and project managers to marketing and customer support, our team handles the details so you can focus on building your business. Let us help you accelerate your journey from idea to impact.
@@ -289,7 +290,7 @@ const canvasRef = useRef(null);
           <div className="row mt-5">
             <div className="col-lg-12">
               <div className="heading_block mb-5">
-                <h2 className="heading_text">Why Choose Workdeskva for Startups?</h2>
+                <h2 className="heading_text">Why Choose <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> for Startups?</h2>
               </div>
             </div>
           </div>

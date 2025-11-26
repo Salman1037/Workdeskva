@@ -4,18 +4,18 @@ const stats = [
   {
     value: 1000,
     suffix: '+',
-    label: 'Our customers have hired over 1,000 remote talent with WorkdeskVA.'
+    label: 'Our customers have hired over 1,000 remote talent with ' + 'WorkDesk VA.'
   },
   {
     value: 50,
     prefix: '$',
     suffix: 'M+',
-    label: 'WorkdeskVA has saved clients $50M+ in staffing costs and counting.'
+    label: 'WorkDesk VA has saved clients $50M+ in staffing costs and counting.'
   },
   {
     value: 500,
     suffix: '+',
-    label: 'Over 500 businesses trust WorkdeskVA with their remote staffing needs.'
+    label: 'Over 500 businesses trust WorkDesk VA with their remote staffing needs.'
   }
 ];
 
@@ -88,7 +88,19 @@ const CountUpStats = () => {
             <span className="countup-value">
               {formatValue(counts[i] >= stat.value ? stat.value : counts[i], stat.prefix, stat.suffix, i)}
             </span>
-            <div className="countup-label">{stat.label}</div>
+            <div className="countup-label">
+              {stat.label.split('WorkDesk VA').reduce((acc, part, i, arr) => {
+                if (i === arr.length - 1) return acc.concat(part);
+                return acc.concat(
+                  part,
+                  <span key={i} className="workdeskva-brand">
+                    <span className="workdeskva-bold">Work</span>
+                    <span className="workdeskva-light">Desk</span>
+                    <span className="workdeskva-va">VA</span>
+                  </span>
+                );
+              }, [])}
+            </div>
           </div>
         ))}
       </div>

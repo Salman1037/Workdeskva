@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 
 const Footer = () => {
@@ -48,7 +49,7 @@ const Footer = () => {
             <div className="footer_widget pe-md-3">
               <h2 className="footer_info_title">Newsletter</h2>
               <p>
-                Sign up to Work Desk VA weekly newsletter to get the latest updates.
+                Sign up to <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> weekly newsletter to get the latest updates.
               </p>
               <form className="footer_newslatter" action="#">
                 <label htmlFor="footer_mail_input">
@@ -83,70 +84,105 @@ const Footer = () => {
           </div>
           <div className="col-lg-3 col-md-6 col-sm-6">
             <div className="footer_widget">
-              <h3 className="footer_info_title">Services</h3>
+              <h3 className="footer_info_title">Hire Talent</h3>
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="ai-ml">
+                  <Link to="/Aisoftware">
                     <span className="icon_list_text">
-                      AI Mechine Learning
+                      AI &amp; Software Engineers
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="dedicated-developer">
+                  <Link to="/Digitalmarkiting">
                     <span className="icon_list_text">
-                      Dedicated Developer
+                      Digital Marketing
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="devops-cloud">
+                  <Link to="/Adminsupport">
                     <span className="icon_list_text">
-                      DevOps &amp; Cloud Engineers
+                      Customer Support &amp; Admin
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="qa-testing">
+                  <Link to="/TeamServices">
                     <span className="icon_list_text">
-                      QA &amp; Testing
+                      Team Service
                     </span>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
           </div>
           <div className="col-lg-2 col-md-6 col-sm-6">
             <div className="footer_widget">
-              <h3 className="footer_info_title" />
+              <h3 className="footer_info_title">Industries We Serve</h3>
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="email-marketing">
+                  <Link to="/Ai-data-industry">
                     <span className="icon_list_text">
-                      Email Marketing
+                      AI &amp; Data
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="e-commerce">
+                  <Link to="/It-and-software-industry">
                     <span className="icon_list_text">
-                      E-Commerce Services
+                      IT &amp; Software Development
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="search-engine-optimization">
+                  <Link to="/startups-and-entrepreneur-industry">
                     <span className="icon_list_text">
-                      SEO Optimization
+                      Startups &amp; Entrepreneurs
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="customer-support">
+                  <Link to="/education-and-coaching-industry">
                     <span className="icon_list_text">
-                      Customer Support
+                      Education &amp; Coaching
                     </span>
-                  </a>
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="col-lg-2 col-md-6 col-sm-6">
+            <div className="footer_widget">
+              <h3 className="footer_info_title">More Industries</h3>
+              <ul className="icon_list unordered_list_block">
+                <li>
+                  <Link to="/marketing-and-advertising-industry">
+                    <span className="icon_list_text">
+                      Marketing &amp; Advertising
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/healthcare-and-wellness-industry">
+                    <span className="icon_list_text">
+                      Healthcare &amp; Wellness
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/real-estate-industry">
+                    <span className="icon_list_text">
+                      Real Estate
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/e-commerce-and-retail-industry">
+                    <span className="icon_list_text">
+                      E-commerce &amp; Retail
+                    </span>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -156,32 +192,39 @@ const Footer = () => {
               <h3 className="footer_info_title">Information</h3>
               <ul className="icon_list unordered_list_block">
                 <li>
-                  <a href="about">
+                  <Link to="/">
                     <span className="icon_list_text">
-                      About Work Desk VA
+                      Home
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="pricing">
+                  <Link to="/about">
                     <span className="icon_list_text">
-                      Our Plans
+                      About <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="contact">
+                  <Link to="/pricing">
                     <span className="icon_list_text">
-                      Contact
+                      Pricing
                     </span>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="blog">
+                  <Link to="/blog">
                     <span className="icon_list_text">
                       Blogs
                     </span>
-                  </a>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/contact">
+                    <span className="icon_list_text">
+                      Contact
+                    </span>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -193,13 +236,12 @@ const Footer = () => {
   <div className="footer_bottom ">
     <div className="container d-md-flex align-items-md-center justify-content-md-between">
       <p className="copyright_text m-0">
-        Copyright © 2025 Work Desk VA, All rights reserved.
+        Copyright © 2025 <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>, All rights reserved.
       </p>
       <p className="copyright_text m-0">
-        <a href="support" target="_blank">Support</a> |
-        <a href="privacy-policy" target="_blank">Privacy</a> |
-        <a href="terms" target="_blank">Terms &amp; Condition </a> |
-        <a href="refund-policy" target="_blank">Refund Policy </a>
+        <Link to="/support">Support</Link> |
+        <Link to="/privacy-policy">Privacy</Link> |
+        <Link to="/refund-policy">Refund Policy</Link>
       </p>
     </div>
   </div>

@@ -250,7 +250,7 @@ function Hero() {
               </h1>
               
               <p className="hero_description">
-                From screening to onboarding, <b>work</b>Desk Va helps you hire remote talent without the usual delays.
+                From screening to onboarding, <b>Work</b>Desk Va helps you hire remote talent without the usual delays.
               </p>
               
               <div className="hero_buttons">

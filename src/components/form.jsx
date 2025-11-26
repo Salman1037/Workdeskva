@@ -305,9 +305,8 @@ const Form = () => {
                     maxWidth: 420,
                   }}
                 >
-                  “Work Desk VA is extremely talented and delivered the project
-                  on time and on budget. I would definitely recommend Work Desk VA
-                  for any machine learning project you need help with!”
+                  “                  <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> is extremely talented and delivered the project
+                  on time and on budget. I would definitely recommend <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span> for any machine learning project you need help with!"”
                 </p>
               </div>
             </div>

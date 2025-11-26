@@ -142,14 +142,15 @@ const DigitalMarketing = () => {
       overflow: 'hidden',
       width: '100%',
       maxWidth: '100vw',
-      position: 'relative'
+      position: 'relative',
+      paddingTop: '130px'
     }}>
       <div style={{ 
         margin: 0, 
         padding: 0, 
         overflow: 'hidden',
         width: '100%',
-        height: '100vh',
+        height: '60vh',
         position: 'relative'
       }}>
         <canvas

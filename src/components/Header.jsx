@@ -49,8 +49,10 @@ function Header() {
     };
   }, [isMobileMenuOpen]);
 
+  // Close dropdowns when route changes
   useEffect(() => {
     setIsMobileMenuOpen(false);
+    setDropdownStates({});
   }, [location]);
 
   const toggleMobileMenu = () => {
@@ -65,6 +67,31 @@ function Header() {
       }));
     }
   };
+
+  // Handle dropdown hover for desktop
+  const handleDropdownMouseEnter = (menuId) => {
+    if (window.innerWidth > 991) {
+      setDropdownStates(prev => ({
+        ...prev,
+        [menuId]: true
+      }));
+    }
+  };
+
+  const handleDropdownMouseLeave = (menuId) => {
+    if (window.innerWidth > 991) {
+      setDropdownStates(prev => ({
+        ...prev,
+        [menuId]: false
+      }));
+    }
+  };
+
+  // Close dropdown when a link is clicked
+  const handleDropdownLinkClick = () => {
+    setDropdownStates({});
+  };
+  
 
   return (
       <header className="site_header site_header_1">
@@ -93,7 +120,11 @@ function Header() {
                     Home
                   </Link>
                 </li>
-                <li className="dropdown">
+                <li 
+                  className="dropdown"
+                  onMouseEnter={() => handleDropdownMouseEnter('hireTalent')}
+                  onMouseLeave={() => handleDropdownMouseLeave('hireTalent')}
+                >
                   <a 
                     className="nav-link" 
                     href="#" 
@@ -116,7 +147,7 @@ function Header() {
                           <div className="megamenu_pages_wrapper mb-5">
                             <div className="row">
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/Aisoftware">
+                                <Link className="iconbox_block_2" to="/Aisoftware" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={aiSoftwareIcon} alt="ai-software SVG Icon" />
@@ -129,7 +160,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/Digitalmarkiting">
+                                <Link className="iconbox_block_2" to="/Digitalmarkiting" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={marketingAdvertisingIcon} alt="marketing-advertising SVG Icon" />
@@ -142,7 +173,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/Adminsupport">
+                                <Link className="iconbox_block_2" to="/Adminsupport" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={technicalSupportIcon} alt="technical-support SVG Icon" />
@@ -155,7 +186,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/TeamServices">
+                                <Link className="iconbox_block_2" to="/TeamServices" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={teamStaffingIcon} alt="team-staffing SVG Icon" />
@@ -184,7 +215,11 @@ function Header() {
                     </div>
                   </div>
                 </li>
-                <li className="dropdown">
+                <li 
+                  className="dropdown"
+                  onMouseEnter={() => handleDropdownMouseEnter('industries')}
+                  onMouseLeave={() => handleDropdownMouseLeave('industries')}
+                >
                   <a 
                     className="nav-link" 
                     href="#" 
@@ -207,7 +242,7 @@ function Header() {
                           <div className="megamenu_pages_wrapper mb-5">
                             <div className="row">
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/Ai-data-industry">
+                                <Link className="iconbox_block_2" to="/Ai-data-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={aiIndustryIcon} alt="ai-industry SVG Icon" />
@@ -220,7 +255,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/It-and-software-industry">
+                                <Link className="iconbox_block_2" to="/It-and-software-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={webDevIndustryIcon} alt="web-dev-industry SVG Icon" />
@@ -233,7 +268,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/startups-and-entrepreneur-industry">
+                                <Link className="iconbox_block_2" to="/startups-and-entrepreneur-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={startupIndustryIcon} alt="startup-industry SVG Icon" />
@@ -246,7 +281,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/education-and-coaching-industry">
+                                <Link className="iconbox_block_2" to="/education-and-coaching-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={educationIndustryIcon} alt="education-industry SVG Icon" />
@@ -259,7 +294,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/marketing-and-advertising-industry">
+                                <Link className="iconbox_block_2" to="/marketing-and-advertising-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={marketingIndustryIcon} alt="marketing-industry SVG Icon" />
@@ -272,7 +307,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/healthcare-and-wellness-industry">
+                                <Link className="iconbox_block_2" to="/healthcare-and-wellness-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={healthcareIndustryIcon} alt="healthcare-industry SVG Icon" />
@@ -285,7 +320,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/real-estate-industry">
+                                <Link className="iconbox_block_2" to="/real-estate-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={realEstateIndustryIcon} alt="real-estate-industry SVG Icon" />
@@ -298,7 +333,7 @@ function Header() {
                                 </Link>
                               </div>
                               <div className="col-lg-3 col-md-6">
-                                <Link className="iconbox_block_2" to="/e-commerce-and-retail-industry">
+                                <Link className="iconbox_block_2" to="/e-commerce-and-retail-industry" onClick={handleDropdownLinkClick}>
                                   <span className="icon_title_wrap">
                                     <small className="iconbox_icon">
                                       <img src={ecommerceIndustryIcon} alt="ecommerce-industry SVG Icon" />

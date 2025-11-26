@@ -1632,8 +1632,18 @@ input[type=search]::-webkit-search-results-decoration {
   padding: 60px 0;
   position: fixed;
   border-radius: 0px;
-  transform: translate(0%, 4px);
-  box-shadow: -2px 24px 52px 0 rgba(0, 0, 0, 0.1); }
+  transform: translate(0%, -4px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  box-shadow: -2px 24px 52px 0 rgba(0, 0, 0, 0.1);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease; }
+
+.mega_menu_wrapper.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(0%, 0px); }
   .mega_menu_wrapper .megamenu_pages_wrapper {
     margin: -15px; }
   .mega_menu_wrapper .site_author {
@@ -1703,10 +1713,6 @@ input[type=search]::-webkit-search-results-decoration {
         color: var(--bs-dark); }
         .mega_menu_wrapper .megamenu_widget ul li a:hover {
           color: var(--bs-primary); }
-
-@media screen and (min-width: 992px) {
-  .dropdown:hover > .mega_menu_wrapper {
-    transform: translate(0%, 0px); } }
 .megamenu_case {
   padding: 50px; }
   .megamenu_case h3 {

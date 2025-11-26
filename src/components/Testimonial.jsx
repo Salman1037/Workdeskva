@@ -9,16 +9,16 @@ SwiperCore.use([Autoplay]);
 
 const testimonials = [
   { name: "James Dixon", message: "Fantastically professional! Will use again and would absolutely recommend!", avatar: "https://randomuser.me/api/portraits/men/75.jpg" },
-  { name: "Danny Binson", message: "WorkDeskVa did an outstanding job on our project. They quickly understood complex requirements, optimized performance, and delivered advanced features with clean, scalable code. Communication was clear and proactive. Highly recommended for any AI, web, or full-stack project.", avatar: "https://randomuser.me/api/portraits/men/32.jpg" },
-  { name: "Jenny Mustazza", message: "WorkDeskVa is extremely talented and delivered the project on time and on budget. I would definitely recommend WorkDeskVa for any machine learning project you need help with!", avatar: "https://randomuser.me/api/portraits/women/68.jpg" },
-  { name: "Chris Allen", message: "WorkDeskVa was a pleasure to work with. They submitted a strong application and clearly explained their approach to the task from the outset. The quality of their work was excellent, and their communication throughout the project was reliable and clear.", avatar: "https://randomuser.me/api/portraits/men/65.jpg" },
+  { name: "Danny Binson", message: "Our experience with WorkDesk VA was outstanding. They quickly understood complex requirements, optimized performance, and delivered advanced features with clean, scalable code. Communication was clear and proactive. Highly recommended for any AI, web, or full-stack project.", avatar: "https://randomuser.me/api/portraits/men/32.jpg" },
+  { name: "Jenny Mustazza", message: "WorkDesk VA is extremely talented and delivered the project on time and on budget. I would definitely recommend WorkDesk VA for any machine learning project you need help with!", avatar: "https://randomuser.me/api/portraits/women/68.jpg" },
+  { name: "Chris Allen", message: "WorkDesk VA was a pleasure to work with. They submitted a strong application and clearly explained their approach to the task from the outset. The quality of their work was excellent, and their communication throughout the project was reliable and clear.", avatar: "https://randomuser.me/api/portraits/men/65.jpg" },
   { name: "James Stinson, Full Potential", message: "Great contractor, will work with again. Thank you!", avatar: "https://randomuser.me/api/portraits/men/44.jpg" },
   { name: "Enid Crooks", message: "Thank you for your hard work.", avatar: "https://randomuser.me/api/portraits/women/44.jpg" },
-  { name: "Samantha De Ceco", message: "WorkDeskVa did a fantastic job with creating an AI ML Model, highly recommended.", avatar: "https://randomuser.me/api/portraits/women/65.jpg" },
-  { name: "David York", message: "WorkDeskVa did a great job, they're very easy to work with, and a true professional. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
-  { name: "Lauren Stevens", message: "WorkDeskVa delivered good work on this AI Chatbot development project and I enjoyed working with them. Communication was top-notch, all deadlines were met, and their skills were strong. I’ll likely have more jobs for them in the future.", avatar: "https://randomuser.me/api/portraits/women/26.jpg" },
-  { name: "Jack Stevens", message: "WorkDeskVa is exceptional. Their skills in Angular and NodeJS are great. They did a quick job and delivered us quality work. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/22.jpg" },
-  { name: "Ahmad Mughal", message: "WorkDeskVa did an exceptional job. Their expertise in AI and NLP are excellent. They understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/67.jpg" },
+  { name: "Samantha De Ceco", message: "WorkDesk VA did a fantastic job with creating an AI ML Model, highly recommended.", avatar: "https://randomuser.me/api/portraits/women/65.jpg" },
+  { name: "David York", message: "WorkDesk VA did a great job, they're very easy to work with, and a true professional. 5-stars!", avatar: "https://randomuser.me/api/portraits/men/13.jpg" },
+  { name: "Lauren Stevens", message: "WorkDesk VA delivered good work on this AI Chatbot development project and I enjoyed working with them. Communication was top-notch, all deadlines were met, and their skills were strong. I'll likely have more jobs for them in the future.", avatar: "https://randomuser.me/api/portraits/women/26.jpg" },
+  { name: "Jack Stevens", message: "WorkDesk VA is exceptional. Their skills in Angular and NodeJS are great. They did a quick job and delivered us quality work. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/22.jpg" },
+  { name: "Ahmad Mughal", message: "WorkDesk VA did an exceptional job. Their expertise in AI and NLP are excellent. They understood all requirements and delivered the work before deadline. HIGHLY RECOMMENDED!", avatar: "https://randomuser.me/api/portraits/men/67.jpg" },
 ];
 
 const Testimonial = () => {
@@ -29,7 +29,7 @@ const Testimonial = () => {
           <h2 className="heading_text">What Our Clients Say</h2>
           <p className="heading_description">
             Hear directly from our satisfied clients about their experience working with{' '}
-            <span style={{ fontWeight: 'bold', color: '#23BABF' }}>WorkDeskVA</span>.
+            <span className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>.
           </p>
         </div>
 
@@ -70,11 +70,11 @@ const Testimonial = () => {
                   </div>
                   <p className="message">
                     “{
-                      t.message.split(/WorkDeskVa/).reduce((acc, part, i, arr) => {
+                      t.message.split(/WorkDesk VA/).reduce((acc, part, i, arr) => {
                         if (i === arr.length - 1) return acc.concat(part);
                         return acc.concat(
                           part,
-                          <span key={i} style={{ fontWeight: 'bold', color: '#23BABF' }}>WorkDeskVa</span>
+                          <span key={i} className="workdeskva-brand"><span className="workdeskva-bold">Work</span><span className="workdeskva-light">Desk</span><span className="workdeskva-va">VA</span></span>
                         );
                       }, [])
                     }”
