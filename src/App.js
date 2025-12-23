@@ -1,6 +1,7 @@
 
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { HelmetProvider, Helmet } from 'react-helmet-async';
+import { Analytics } from '@vercel/analytics/react';
 import Home from './pages/Home';
 import About from './pages/About';
 import pageMetaData from './constants/metaData';
@@ -82,6 +83,7 @@ function App() {
           <title>{currentMeta.title}</title>
           <meta name="description" content={currentMeta.description} />
         </Helmet>
+        <Analytics />
         <ScrollToTop />
         {!hideShell && <Header />}
       <Routes>
